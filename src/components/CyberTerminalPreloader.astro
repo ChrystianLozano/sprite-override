@@ -1,35 +1,36 @@
 ---
 ---
-<!-- TREASURE HUNTERS MULTIVERSE STYLE-SHIFT PRELOADER -->
+<!-- FORTNITE INFINITO / INFINITE COSMIC RIFT PRELOADER -->
 <div id="cyber-preloader" class="cyber-preloader-overlay">
-  <div class="preloader-halftone-bg"></div>
   <div class="terminal-box">
     <div class="terminal-header">
       <div class="terminal-title">
-        <span class="compass-spin">🧭</span> CAZATESOROS.EXE // トレジャーハンターズ
+        <svg width="18" height="10" viewBox="0 0 28 16" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M8.5 3.5C5.2 3.5 2.5 5.5 2.5 8s2.7 4.5 6 4.5c3.5 0 5.5-4.5 5.5-4.5s2-4.5 5.5-4.5c3.3 0 6 2 6 4.5s-2.7 4.5-6 4.5c-3.5 0-5.5-4.5-5.5-4.5S12 3.5 8.5 3.5Z" />
+        </svg>
+        <span>INFINITO.RIFT // ∞ | T1</span>
       </div>
-      <div class="retro-window-controls">
-        <span class="win-btn">□</span>
-        <span class="win-btn">_</span>
-        <span class="win-btn win-close">X</span>
+      <div class="preloader-dots" aria-hidden="true">
+        <span class="preloader-dot c1"></span>
+        <span class="preloader-dot c2"></span>
+        <span class="preloader-dot c3"></span>
       </div>
     </div>
 
     <div class="terminal-body">
-      <!-- Dynamic Font-Shifting Teaser Logo (Inspired by estio1-estio6) -->
       <div class="preloader-logo-stage">
-        <span class="preloader-katakana">フォートナイト • トレジャーハンターズ</span>
-        <div id="preloader-style-word" class="preloader-style-word style-step-1">FORTNITE</div>
-        <div class="preloader-sub-pill">THE GREATEST ADVENTURE OF ALL TIME</div>
+        <span class="preloader-eyebrow">FORTNITE</span>
+        <div id="preloader-style-word" class="preloader-style-word">INFINITO</div>
+        <div class="preloader-sub-pill">EL FUTURO TIENE UN COMIENZO</div>
       </div>
 
       <div id="terminal-lines" class="terminal-lines">
-        <!-- Dynamic adventure logs inserted via JS -->
+        <!-- Dynamic cosmic sync logs inserted via JS -->
       </div>
 
       <div class="terminal-progress-container">
         <div class="terminal-progress-text">
-          <span id="term-status-label">ABRIendo COFRE DEL TESORO...</span>
+          <span id="term-status-label">ABRIENDO GRIETA INFINITA...</span>
           <span id="term-percent">0%</span>
         </div>
         <div class="terminal-progress-bar-bg">
@@ -42,32 +43,26 @@
 
 <script>
   const terminalMessages = [
-    { text: "DESPLEGANDO MAPA DEL TESORO [CAPÍTULO 7 • MINI TEMPORADA]...", status: "MAPA OK", styleClass: "style-step-1", delay: 120 },
-    { text: "CARGANDO ARTE POP-ART, PUNK ZINE & MANGA HALFTONE...", status: "6 ESTILOS", styleClass: "style-step-2", delay: 320 },
-    { text: "LOCALIZANDO ESPÍRITUS Y COFRES LEGENDARIOS...", status: "LISTO", styleClass: "style-step-3", delay: 540 },
-    { text: "SINCRONIZANDO PLANTILLA [FORTNITE.MUDO.GAMES]...", status: "100%", styleClass: "style-step-4", delay: 760 },
-    { text: "¡BIENVENIDO A CAZATESOROS!", status: "ZARPAR 🏴‍☠️", styleClass: "style-step-5", delay: 980 }
+    { text: "ESTABILIZANDO NÚCLEO INFINITO [∞ | T1]...", status: "RIFT OK", delay: 90 },
+    { text: "CARGANDO NUEVOS ESPÍRITUS INFINITO Y VARIANTES...", status: "21 NUEVOS", delay: 250 },
+    { text: "ARCHIVANDO ESPÍRITUS DEL CAPÍTULO 7 [T4 & MINI TEMP.]...", status: "221 ARCHIVO", delay: 430 },
+    { text: 'SINCRONIZANDO PLANTILLA [<span class="burbank-brand">fortnite.mudo.games</span>]...', status: "100%", delay: 620 }
   ];
 
   const linesContainer = document.getElementById('terminal-lines');
   const progressBarFill = document.getElementById('term-progress-bar-fill');
   const percentText = document.getElementById('term-percent');
   const preloader = document.getElementById('cyber-preloader');
-  const styleWord = document.getElementById('preloader-style-word');
 
-  function runTreasureSequence() {
+  function runInfiniteSequence() {
     terminalMessages.forEach((msg, idx) => {
       setTimeout(() => {
         if (!linesContainer) return;
 
-        if (styleWord && msg.styleClass) {
-          styleWord.className = `preloader-style-word ${msg.styleClass}`;
-        }
-
         const lineEl = document.createElement('div');
         lineEl.className = 'term-line';
         lineEl.innerHTML = `
-          <span class="term-prefix">✦</span>
+          <span class="term-prefix">∞</span>
           <span class="term-text">${msg.text}</span>
           ${msg.status ? `<span class="term-status-ok">[${msg.status}]</span>` : ''}
         `;
@@ -83,9 +78,9 @@
               preloader.classList.add('preloader-hidden');
               setTimeout(() => {
                 preloader.remove();
-              }, 450);
+              }, 420);
             }
-          }, 250);
+          }, 220);
         }
       }, msg.delay);
     });
@@ -95,14 +90,14 @@
         preloader.classList.add('preloader-hidden');
         setTimeout(() => {
           preloader.remove();
-        }, 450);
+        }, 420);
       }
-    }, 1800);
+    }, 1500);
   }
 
   if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', runTreasureSequence);
+    document.addEventListener('DOMContentLoaded', runInfiniteSequence);
   } else {
-    runTreasureSequence();
+    runInfiniteSequence();
   }
 </script>

@@ -1,46 +1,25 @@
 ---
 ---
-<!-- Dynamic Multiverse Pure CSS & SVG Background Stage (Changes on every click!) -->
-<div class="multiverse-bg-stage" aria-hidden="true">
-  <div class="bg-layer-art"></div>
-  <div class="bg-layer-halftone"></div>
-  <div class="bg-layer-panels"></div>
-  <div class="bg-layer-decor">
-    <!-- Pirate Compass Rose SVG (Treasure & Parchment Map styles) -->
-    <svg class="bg-compass-svg" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <circle cx="100" cy="100" r="88" stroke="currentColor" stroke-width="1.8" stroke-dasharray="6 4" />
-      <circle cx="100" cy="100" r="72" stroke="currentColor" stroke-width="1.2" />
-      <circle cx="100" cy="100" r="18" stroke="currentColor" stroke-width="1.8" />
-      <path d="M100 4 L114 86 L196 100 L114 114 L100 196 L86 114 L4 100 L86 86 Z" stroke="currentColor" stroke-width="1.8" fill="currentColor" fill-opacity="0.1" />
-      <path d="M32 32 L92 84 L168 32 L116 92 L168 168 L108 116 L32 168 L84 108 Z" stroke="currentColor" stroke-width="1" />
-    </svg>
-
-    <!-- Comic Starburst Explosion SVG (Bubble & Pop-Art styles) -->
-    <svg class="bg-starburst-svg" viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <polygon points="250,10 295,140 420,45 355,175 490,180 375,255 485,350 345,330 390,475 275,380 230,495 195,365 75,455 135,320 10,310 125,235 20,130 160,165 125,25 225,135" stroke="currentColor" stroke-width="3" fill="currentColor" fill-opacity="0.06" />
-    </svg>
-
-    <!-- Punk Crown & Graffiti X-Spray SVG (Punk Zine style) -->
-    <svg class="bg-punk-svg" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <path d="M40 310 L90 110 L175 220 L230 70 L295 215 L365 120 L330 310 Z" stroke="currentColor" stroke-width="6" fill="currentColor" fill-opacity="0.05" />
-      <path d="M35 75 L135 175 M135 75 L35 175" stroke="#ff2a85" stroke-width="8" stroke-linecap="round" stroke-opacity="0.35" />
-    </svg>
-  </div>
+<!-- Cosmic Fortnite Infinite Background Stage -->
+<div class="infinite-bg-stage" aria-hidden="true">
+  <div class="bg-layer-nebula"></div>
+  <div class="bg-layer-stars"></div>
+  <div class="bg-layer-grid"></div>
 </div>
 
-<!-- Fortnite Treasure Hunters Navigation Bar -->
+<!-- Fortnite Infinite Navigation Bar -->
 <nav class="fortnite-nav">
   <div class="nav-container">
     <div class="nav-brand">
       <a href="https://fortnite.mudo.games/" target="_blank" rel="noopener noreferrer" class="mudo-brand-logo" data-text="fortnite.mudo.games">
         fortnite.mudo.games
       </a>
-      <span class="nav-katakana-tag">トレジャー</span>
+      <span id="nav-infinity-chip" class="nav-infinity-chip">∞ INFINITO</span>
     </div>
-    
+
     <div class="nav-status">
-      <div id="nav-season-text" class="nav-season-pill">
-        🏴‍☠️ CAPÍTULO 7 • MINI TEMPORADA
+      <div id="nav-season-text" class="nav-season-pill" title="Clic para cambiar atmósfera cósmica">
+        ∞ | T1 • <span class="burbank-brand">FORTNITE</span> INFINITO
       </div>
 
       <div class="lang-switcher">
@@ -61,29 +40,86 @@
   </div>
 </nav>
 
-<!-- Hero Banner: FORTNITE TREASURE HUNTERS / トレジャーハンターズ -->
-<section class="hero-banner">
+<!-- Hero Banner: FORTNITE INFINITO / INFINITE (∞ | T1) -->
+<section class="hero-banner" title="Clic para cambiar atmósfera cósmica">
+  <!-- Luminous Infinity Rift Ribbon SVG inspired by Fortnite Infinite Key Art -->
+  <div class="hero-infinity-aura" aria-hidden="true">
+    <svg class="hero-infinity-svg rift-loop-pulse" viewBox="0 0 900 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="infRiftGradOuter" x1="80" y1="60" x2="820" y2="240" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#ff3ec8" />
+          <stop offset="28%" stop-color="#00e5ff" />
+          <stop offset="50%" stop-color="#ffffff" />
+          <stop offset="72%" stop-color="#3b82ff" />
+          <stop offset="100%" stop-color="#ff3ec8" />
+        </linearGradient>
+        <linearGradient id="infRiftGradInner" x1="820" y1="40" x2="80" y2="260" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#00e5ff" />
+          <stop offset="45%" stop-color="#c850ff" />
+          <stop offset="60%" stop-color="#ffffff" />
+          <stop offset="100%" stop-color="#00e5ff" />
+        </linearGradient>
+        <radialGradient id="zeroPointFlare" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#ffffff" stop-opacity="0.92" />
+          <stop offset="30%" stop-color="#7ceeff" stop-opacity="0.48" />
+          <stop offset="65%" stop-color="#a855f7" stop-opacity="0.16" />
+          <stop offset="100%" stop-color="#040413" stop-opacity="0" />
+        </radialGradient>
+      </defs>
+
+      <!-- Soft Ambient Rift Halo -->
+      <path
+        d="M450 150 C375 40, 145 30, 115 150 C85 270, 355 265, 450 150 C545 35, 815 30, 785 150 C755 270, 525 260, 450 150 Z"
+        stroke="url(#infRiftGradOuter)"
+        stroke-width="24"
+        stroke-opacity="0.14"
+        fill="none"
+      />
+      <!-- Primary Prismatic Energy Ribbon -->
+      <path
+        d="M450 150 C375 40, 145 30, 115 150 C85 270, 355 265, 450 150 C545 35, 815 30, 785 150 C755 270, 525 260, 450 150 Z"
+        stroke="url(#infRiftGradOuter)"
+        stroke-width="4.5"
+        stroke-linecap="round"
+        stroke-opacity="0.72"
+        fill="none"
+      />
+      <!-- Secondary Offset Harmonic Ribbon -->
+      <path
+        d="M450 150 C365 58, 165 50, 138 150 C112 250, 360 245, 450 150 C540 55, 788 50, 762 150 C735 250, 535 242, 450 150 Z"
+        stroke="url(#infRiftGradInner)"
+        stroke-width="2.5"
+        stroke-linecap="round"
+        stroke-opacity="0.62"
+        fill="none"
+      />
+      <!-- Radiant Center Singularity Star -->
+      <circle cx="450" cy="150" r="82" fill="url(#zeroPointFlare)" />
+    </svg>
+  </div>
+
   <div class="hero-identity-col">
     <div class="fn-chapter-title">
       <span class="fortnite-logo-badge">
         <span class="fortnite-logo-text">FORTNITE</span>
-        <span class="fn-katakana-slash">フォートナイト</span>
       </span>
-      <span class="chapter-dot">✦</span>
-      <span id="hero-subtitle-text">CAPÍTULO 7 | MINI TEMPORADA</span>
     </div>
 
-    <!-- Official CAZATESOROS / トレジャーハンターズ Monumental Lockup -->
-    <div class="glitch-wrapper treasure-lockup">
-      <div class="katakana-gold-top" aria-hidden="true">トレジャー</div>
-      <h1 class="glitch-title treasure-main-title" data-text="CAZATESOROS">CAZATESOROS</h1>
-      <div class="katakana-gold-bottom" aria-hidden="true">ハンターズ</div>
+    <div class="infinite-lockup">
+      <h1 class="infinite-main-title" data-text="INFINITO">INFINITO</h1>
     </div>
 
-    <!-- Brush-Stroke Slogan Banner ("THE GREATEST ADVENTURE OF ALL TIME") -->
+    <div class="hero-season-meta">
+      <svg class="hero-infinity-icon" viewBox="0 0 28 16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M8.5 3.5C5.2 3.5 2.5 5.5 2.5 8s2.7 4.5 6 4.5c3.5 0 5.5-4.5 5.5-4.5s2-4.5 5.5-4.5c3.3 0 6 2 6 4.5s-2.7 4.5-6 4.5c-3.5 0-5.5-4.5-5.5-4.5S12 3.5 8.5 3.5Z" />
+      </svg>
+      <span class="hero-meta-divider" aria-hidden="true"></span>
+      <span id="hero-subtitle-text">T1</span>
+    </div>
+
     <div class="slogan-banner-wrapper">
       <div id="hero-slogan-pill" class="slogan-pill">
-        LA MAYOR AVENTURA DE TODOS LOS TIEMPOS
+        EL FUTURO TIENE UN COMIENZO
       </div>
     </div>
   </div>

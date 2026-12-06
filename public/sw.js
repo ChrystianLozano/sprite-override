@@ -1,14 +1,15 @@
-const CACHE_NAME = 'fortnite-sprites-treasure-hunters-v5';
+const CACHE_NAME = 'fortnite-sprites-infinite-v7';
 const ASSETS_TO_CACHE = [
   '/',
   '/index.html',
   '/site.webmanifest',
+  '/favicon.svg',
   '/favicon.ico',
   '/favicon-32x32.png',
   '/apple-touch-icon.png',
   '/android-chrome-192x192.png',
-  '/android-chrome-512x512.png',
-  '/og-image.png'
+  '/og-image.png',
+  '/fonts/Burbank Big Condensed Black.otf'
 ];
 
 self.addEventListener('install', (event) => {

@@ -555,6 +555,51 @@ const spriteTranslations: Record<string, { es: string; en: string }> = {
   'espiritu-sir-oscar-segundo-afortunado-fortune-sir-oscar-the-second-sprite-fortnite.webp': { es: 'Espíritu Sir Óscar Segundo Afortunado', en: 'Fortune Sir Oscar the Second Sprite' },
   'espiritu-sir-oscar-segundo-maldito-cursed-sir-oscar-the-second-sprite-fortnite.webp': { es: 'Espíritu Sir Óscar Segundo Maldito', en: 'Cursed Sir Oscar the Second Sprite' },
   'espiritu-sir-oscar-segundo-dorado-gold-sir-oscar-the-second-sprite-fortnite.webp': { es: 'Espíritu Sir Óscar Segundo Dorado', en: 'Gold Sir Oscar the Second Sprite' },
+
+  // =========================================================================
+  // FORTNITE INFINITO / INFINITE (∞ | T1 / ∞ | S1) - 21 NUEVOS ESPÍRITUS
+  // =========================================================================
+
+  // 1. Fin (Infinity)
+  'T_Icon_BR_Creature_Sprite_Infinity_L.webp': { es: 'Espíritu Fin', en: 'Fin Sprite' },
+  'T_Icon_BR_Creature_Sprite_Infinity_Infinite_L.webp': { es: 'Espíritu Fin Infinito', en: 'Infinite Fin Sprite' },
+
+  // 2. Nox (Nox + Out of Time Special)
+  'T_Icon_BR_Creature_Sprite_Nox_L.webp': { es: 'Espíritu Nox', en: 'Nox Sprite' },
+  'T_Icon_BR_Creature_Sprite_Nox_Infinite_L.webp': { es: 'Espíritu Nox Infinito', en: 'Infinite Nox Sprite' },
+  'T_Icon_BR_Creature_Sprite_Nox_Special_L.webp': { es: 'Espíritu Nox Fuera de Tiempo', en: 'Out of Time Nox Sprite' },
+
+  // 3. Dirk (Assassin)
+  'T_Icon_BR_Creature_Sprite_Assassin_L.webp': { es: 'Espíritu Dirk', en: 'Dirk Sprite' },
+  'T_Icon_BR_Creature_Sprite_Assassin_Infinite_L.webp': { es: 'Espíritu Dirk Infinito', en: 'Infinite Dirk Sprite' },
+
+  // 4. Cammo (Commando)
+  'T_Icon_BR_Creature_Sprite_Commando_L.webp': { es: 'Espíritu Cammo', en: 'Cammo Sprite' },
+  'T_Icon_BR_Creature_Sprite_Commando_Infinite_L.webp': { es: 'Espíritu Cammo Infinito', en: 'Infinite Cammo Sprite' },
+
+  // 5. Maddival (Knight)
+  'T_Icon_BR_Creature_Sprite_Knight_L.webp': { es: 'Espíritu Maddival', en: 'Maddival Sprite' },
+  'T_Icon_BR_Creature_Sprite_Knight_Infinite_L.webp': { es: 'Espíritu Maddival Infinito', en: 'Infinite Maddival Sprite' },
+
+  // 6. Burdie (Burdee)
+  'T_Icon_BR_Creature_Sprite_Burdee_L.webp': { es: 'Espíritu Burdie', en: 'Burdie Sprite' },
+  'T_Icon_BR_Creature_Sprite_Burdee_Infinite_L.webp': { es: 'Espíritu Burdie Infinito', en: 'Infinite Burdie Sprite' },
+
+  // 7. Durry (Durr)
+  'T_Icon_BR_Creature_Sprite_Durr_L.webp': { es: 'Espíritu Durry', en: 'Durry Sprite' },
+  'T_Icon_BR_Creature_Sprite_Durr_Infinite_L.webp': { es: 'Espíritu Durry Infinito', en: 'Infinite Durry Sprite' },
+
+  // 8. Stitchup (Dr)
+  'T_Icon_BR_Creature_Sprite_Dr_L.webp': { es: 'Espíritu Stitchup', en: 'Stitchup Sprite' },
+  'T_Icon_BR_Creature_Sprite_Dr_Infinite_L.webp': { es: 'Espíritu Stitchup Infinito', en: 'Infinite Stitchup Sprite' },
+
+  // 9. Fixem (Motorhead)
+  'T_Icon_BR_Creature_Sprite_Motorhead_L.webp': { es: 'Espíritu Fixem', en: 'Fixem Sprite' },
+  'T_Icon_BR_Creature_Sprite_Motorhead_Infinite_L.webp': { es: 'Espíritu Fixem Infinito', en: 'Infinite Fixem Sprite' },
+
+  // 10. Specks (Owl)
+  'T_Icon_BR_Creature_Sprite_Owl_L.webp': { es: 'Espíritu Specks', en: 'Specks Sprite' },
+  'T_Icon_BR_Creature_Sprite_Owl_Infinite_L.webp': { es: 'Espíritu Specks Infinito', en: 'Infinite Specks Sprite' },
 };
 
 function parseSpriteTitles(filename: string): { titleEs: string; titleEn: string } {
@@ -569,6 +614,18 @@ function parseSpriteTitles(filename: string): { titleEs: string; titleEn: string
 }
 
 const familyOrder = [
+  // Fortnite Infinito / Infinite (∞ | T1)
+  'fin',
+  'nox',
+  'dirk',
+  'cammo',
+  'maddival',
+  'burdie',
+  'durry',
+  'stitchup',
+  'fixem',
+  'specks',
+
   // C7S5 Mini Temporada: Cazatesoros (Treasure Hunters)
   'barry-o-fish',
   'chester',
@@ -619,6 +676,18 @@ const familyOrder = [
 ];
 
 function getFamily(filename: string): string {
+  // Fortnite Infinito / Infinite (∞ | T1)
+  if (filename.includes('Sprite_Infinity_')) return 'fin';
+  if (filename.includes('Sprite_Nox_')) return 'nox';
+  if (filename.includes('Sprite_Assassin_')) return 'dirk';
+  if (filename.includes('Sprite_Commando_')) return 'cammo';
+  if (filename.includes('Sprite_Knight_')) return 'maddival';
+  if (filename.includes('Sprite_Burdee_')) return 'burdie';
+  if (filename.includes('Sprite_Durr_')) return 'durry';
+  if (filename.includes('Sprite_Dr_')) return 'stitchup';
+  if (filename.includes('Sprite_Motorhead_')) return 'fixem';
+  if (filename.includes('Sprite_Owl_')) return 'specks';
+
   // C7S5 Mini Temporada: Cazatesoros (Treasure Hunters)
   if (filename.includes('BarrelOfFish') || filename.includes('barry')) return 'barry-o-fish';
   if (filename.includes('CoinPile') || filename.includes('plundarrgh') || filename.includes('saqueacofres')) return 'plundarrgh';
@@ -672,6 +741,8 @@ function getFamily(filename: string): string {
 }
 
 function getTier(filename: string): number {
+  if (filename.includes('_Special_')) return 10;
+  if (filename.includes('_Infinite_')) return 9;
   if (filename.includes('quack') || filename.includes('Quack') || filename.includes('cuac') || filename.includes('Cuac')) return 7;
   if (filename.includes('dulce-o-truco') || filename.includes('trick-or-treat') || filename.includes('TrickTreat')) return 6;
   if (filename.includes('cazarreompensas') || filename.includes('cazarrecompensas') || filename.includes('bounty-hunter') || filename.includes('BountyHunter') || filename.includes('azarrecompensas')) return 5;
@@ -683,53 +754,38 @@ function getTier(filename: string): number {
   return 1;
 }
 
-function getBountyReward(filename: string, tier: number): string {
-  let hash = 0;
-  for (let i = 0; i < filename.length; i++) {
-    hash = ((hash << 5) - hash + filename.charCodeAt(i)) | 0;
+function getVariantMeta(filename: string, tier: number, season: string): { tagEs: string; tagEn: string; kind: string } {
+  if (tier === 10) return { tagEs: '✦ FUERA DE TIEMPO', tagEn: '✦ OUT OF TIME', kind: 'special' };
+  if (tier === 9) return { tagEs: '∞ INFINITO', tagEn: '∞ INFINITE', kind: 'infinite' };
+  if (tier === 8) return { tagEs: 'MALDITO', tagEn: 'CURSED', kind: 'cursed' };
+  if (tier === 7) return { tagEs: 'CUAC', tagEn: 'QUACK', kind: 'quack' };
+  if (tier === 6) return { tagEs: 'DULCE O TRUCO', tagEn: 'TRICK OR TREAT', kind: 'halloween' };
+  if (tier === 5) return { tagEs: 'CAZARRECOMPENSAS', tagEn: 'BOUNTY HUNTER', kind: 'bounty' };
+  if (tier === 4) return { tagEs: 'HACKER BOTÍN', tagEn: 'LOOT HACKER', kind: 'loothacker' };
+  if (tier === 3) return { tagEs: 'HACKER', tagEn: 'CHEATMASTER', kind: 'hacker' };
+  if (tier === 2) {
+    if (filename.includes('Jeweled') || filename.includes('Fortune') || filename.includes('fortuna') || filename.includes('afortunado')) {
+      return { tagEs: 'AFORTUNADO', tagEn: 'FORTUNE', kind: 'fortune' };
+    }
+    return { tagEs: 'DORADO', tagEn: 'GOLD', kind: 'gold' };
   }
-  const absHash = Math.abs(hash);
-
-  if (tier === 8 || filename.includes('Cursed') || filename.includes('maldito')) {
-    const billions = 1 + (absHash % 2);
-    const millions = String(300 + (absHash % 690)).padStart(3, '0');
-    return `${billions},${millions},000,000-`;
-  }
-  if (tier === 7) return '1,000,000,000-';
-  if (tier === 2 || filename.includes('Jeweled') || filename.includes('Fortune') || filename.includes('fortuna') || filename.includes('afortunado')) {
-    // Dorado / Gold / Jeweled / Fortune
-    const millions = 500 + (absHash % 490);
-    return `${millions},000,000-`;
-  }
-  if (tier === 5) {
-    // Cazarrecompensas / Bounty Hunter
-    const millions = 300 + (absHash % 450);
-    return `${millions},500,000-`;
-  }
-  if (tier === 4 || tier === 3) {
-    // Hacker / Loot Hacker
-    const millions = 110 + (absHash % 240);
-    const thousands = String(100 + (absHash % 899)).padStart(3, '0');
-    return `${millions},${thousands},000-`;
-  }
-  if (tier === 6) {
-    // Dulce o Truco
-    const millions = 65 + (absHash % 95);
-    return `${millions},000,000-`;
-  }
-  // Base sprites (like reference 10,032,023- / 15,000,000-)
-  const millions = 10 + (absHash % 45);
-  const mid = String(absHash % 999).padStart(3, '0');
-  const low = String((absHash >> 3) % 999).padStart(3, '0');
-  return `${millions},${mid},${low}-`;
+  if (season === 'inf-s1') return { tagEs: '∞ | T1', tagEn: '∞ | S1', kind: 'base-inf' };
+  if (season === 'c7s5') return { tagEs: 'C7 · T5', tagEn: 'C7 · S5', kind: 'base-c7s5' };
+  return { tagEs: 'C7 · T4', tagEn: 'C7 · S4', kind: 'base-c7s4' };
 }
+
+const seasonPriority: Record<string, number> = {
+  'inf-s1': 0,
+  'c7s5': 1,
+  'c7s4': 2,
+};
 
 const sprites = Object.entries(imageModules).map(([path, mod]) => {
   const filename = path.split('/').pop() || '';
   const { titleEs, titleEn } = parseSpriteTitles(filename);
   const tier = getTier(filename);
-  const bountyReward = getBountyReward(filename, tier);
   const season = getSpriteSeason(filename, path);
+  const variant = getVariantMeta(filename, tier, season);
 
   return {
     id: filename,
@@ -737,14 +793,16 @@ const sprites = Object.entries(imageModules).map(([path, mod]) => {
     titleEs,
     titleEn,
     tier,
-    bountyReward,
     season,
+    variantTagEs: variant.tagEs,
+    variantTagEn: variant.tagEn,
+    variantKind: variant.kind,
     imageSrc: mod.default.src,
     imageMetadata: mod.default,
   };
 }).sort((a, b) => {
   if (a.season !== b.season) {
-    return a.season === 'c7s5' ? -1 : 1;
+    return (seasonPriority[a.season] ?? 99) - (seasonPriority[b.season] ?? 99);
   }
   const famA = getFamily(a.filename);
   const famB = getFamily(b.filename);
@@ -768,8 +826,9 @@ const sprites = Object.entries(imageModules).map(([path, mod]) => {
   return a.filename.localeCompare(b.filename);
 });
 
-const c7s4Count = sprites.filter((s) => s.season === 'c7s4').length;
+const infS1Count = sprites.filter((s) => s.season === 'inf-s1').length;
 const c7s5Count = sprites.filter((s) => s.season === 'c7s5').length;
+const c7s4Count = sprites.filter((s) => s.season === 'c7s4').length;
 ---
 
 <!-- Floating Sticky Control HUD -->
@@ -788,8 +847,8 @@ const c7s5Count = sprites.filter((s) => s.season === 'c7s5').length;
       </div>
 
       <div class="cyber-stats-count">
-        <div><span id="i18n-obtained-label">OBTENIDOS:</span> <strong id="marked-count" style="color: var(--neon-green);">0</strong></div>
-        <div><span id="i18n-maxed-label">MAXIADOS:</span> <strong id="maxed-count" style="color: var(--neon-yellow);">0</strong></div>
+        <div><span id="i18n-obtained-label">OBTENIDOS:</span> <strong id="marked-count" style="color: var(--neon-cyan);">0</strong></div>
+        <div><span id="i18n-maxed-label">MAXIADOS:</span> <strong id="maxed-count" style="color: var(--neon-gold);">0</strong></div>
         <div><span id="i18n-missing-label">FALTANTES:</span> <strong id="unmarked-count" style="color: var(--neon-magenta);">0</strong></div>
       </div>
 
@@ -805,24 +864,30 @@ const c7s5Count = sprites.filter((s) => s.season === 'c7s5').length;
       </div>
     </div>
 
-    <!-- Season Filter Section -->
+    <!-- Chapter & Season Filter Section -->
     <div class="cyber-season-bar">
       <div class="season-filter-group">
         <div class="season-filter-label">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
-          <span id="i18n-season-filter-label">TEMPORADA:</span>
+          <svg width="16" height="16" viewBox="0 0 28 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M8.5 3.5C5.2 3.5 2.5 5.5 2.5 8s2.7 4.5 6 4.5c3.5 0 5.5-4.5 5.5-4.5s2-4.5 5.5-4.5c3.3 0 6 2 6 4.5s-2.7 4.5-6 4.5c-3.5 0-5.5-4.5-5.5-4.5S12 3.5 8.5 3.5Z" />
+          </svg>
+          <span id="i18n-season-filter-label">CAPÍTULO / TEMPORADA:</span>
         </div>
         <div class="cyber-season-tabs">
-          <button class="cyber-season-tab active" data-season="c7s5" title="Nueva Mini Temporada (C7S5)">
+          <button class="cyber-season-tab active" data-season="inf-s1" title="Fortnite Infinito • Temporada 1 (∞ | T1)">
             <span class="season-pill-new" id="i18n-season-new-pill">NUEVA</span>
-            <span>C7S5</span>
+            <span id="i18n-season-infs1">∞ | T1</span>
+            <span class="season-tab-count">(<span id="count-infs1">{infS1Count}</span>)</span>
+          </button>
+          <button class="cyber-season-tab" data-season="c7s5" title="Capítulo 7 • Mini Temporada: Cazatesoros (C7S5)">
+            <span id="i18n-season-c7s5">CAP. 7 • MINI TEMP.</span>
             <span class="season-tab-count">(<span id="count-c7s5">{c7s5Count}</span>)</span>
           </button>
-          <button class="cyber-season-tab" data-season="c7s4" title="Temporada Pasada (C7S4)">
-            <span>C7S4</span>
+          <button class="cyber-season-tab" data-season="c7s4" title="Capítulo 7 • Temporada 4 (C7S4)">
+            <span id="i18n-season-c7s4">CAP. 7 • T4</span>
             <span class="season-tab-count">(<span id="count-c7s4">{c7s4Count}</span>)</span>
           </button>
-          <button class="cyber-season-tab" data-season="all" title="Ver todas las temporadas">
+          <button class="cyber-season-tab" data-season="all" title="Ver todos los capítulos y temporadas">
             <span id="i18n-season-all">TODAS</span>
             <span class="season-tab-count">(<span id="count-season-all">{sprites.length}</span>)</span>
           </button>
@@ -834,16 +899,16 @@ const c7s5Count = sprites.filter((s) => s.season === 'c7s5').length;
     <div class="cyber-toolbar">
       <!-- Filter Tabs -->
       <div class="cyber-filters">
-        <button class="cyber-tab active" data-filter="all"><span id="i18n-tab-all">TODOS</span> (<span id="filter-all-count">{c7s5Count}</span>)</button>
+        <button class="cyber-tab active" data-filter="all"><span id="i18n-tab-all">TODOS</span> (<span id="filter-all-count">{infS1Count}</span>)</button>
         <button class="cyber-tab" data-filter="marked"><span id="i18n-tab-marked">✓ OBTENIDOS</span> (<span id="filter-marked-count">0</span>)</button>
         <button class="cyber-tab maxed-tab" data-filter="maxed"><span id="i18n-tab-maxed">👑 MAXIADOS</span> (<span id="filter-maxed-count">0</span>)</button>
-        <button class="cyber-tab unmarked-tab" data-filter="unmarked"><span id="i18n-tab-unmarked">🔥 FALTANTES</span> (<span id="filter-unmarked-count">{c7s5Count}</span>)</button>
+        <button class="cyber-tab unmarked-tab" data-filter="unmarked"><span id="i18n-tab-unmarked">✦ FALTANTES</span> (<span id="filter-unmarked-count">{infS1Count}</span>)</button>
       </div>
 
       <!-- Quick Selection Helpers -->
       <div class="quick-buttons-box" style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
         <button id="btn-select-all" class="btn-cyber-dark" style="font-size: 0.75rem; padding: 0.4rem 0.8rem;">MARCAR OBTENIDOS</button>
-        <button id="btn-select-maxed" class="btn-cyber-dark" style="font-size: 0.75rem; padding: 0.4rem 0.8rem; color: var(--neon-yellow); border-color: rgba(221, 255, 0, 0.4);">MARCAR MAXIADOS</button>
+        <button id="btn-select-maxed" class="btn-cyber-dark" style="font-size: 0.75rem; padding: 0.4rem 0.8rem; color: var(--neon-gold); border-color: rgba(255, 216, 89, 0.35);">MARCAR MAXIADOS</button>
         <button id="btn-deselect-all" class="btn-cyber-dark" style="font-size: 0.75rem; padding: 0.4rem 0.8rem;">DESMARCAR TODOS</button>
       </div>
 
@@ -859,48 +924,48 @@ const c7s5Count = sprites.filter((s) => s.season === 'c7s5').length;
 <main style="max-width: 1200px; margin: 0 auto; padding: 0 0.5rem 4rem;">
   <div id="template-capture-area" class="template-card-container">
     <div class="template-top-rainbow-bar" aria-hidden="true"></div>
-    <!-- Watermark Header with Retro Window Controls & Treasure Hunters Identity -->
+    <!-- Watermark Header with Fortnite Infinite Identity -->
     <div class="template-watermark-header">
       <div class="template-info">
         <div class="template-season-eyebrow">
-          <span class="eyebrow-katakana">トレジャーハンターズ</span>
+          <span class="eyebrow-infinity-badge">∞ | T1</span>
           <span class="eyebrow-dot">✦</span>
-          <span id="i18n-template-season-tag">CAZATESOROS // MINI TEMPORADA</span>
+          <span id="i18n-template-season-tag"><span class="burbank-brand">FORTNITE</span> INFINITO // TEMPORADA 1</span>
         </div>
         <h2><span class="fortnite-logo-text">FORTNITE</span> // <span id="i18n-template-title">PLANTILLA DE ESPÍRITUS</span></h2>
         <div class="template-brand-row">
           <a href="https://fortnite.mudo.games/" target="_blank" rel="noopener noreferrer" class="mudo-template-brand">fortnite.mudo.games</a>
           <span id="i18n-epic-partner-text" class="epic-partner-pill">
-            Apóyame usando el código <strong style="color: var(--neon-magenta);">MUDO</strong> en la tienda de Fortnite <span class="epic-tag">#EpicPartner</span>
+            Apóyame usando el código <strong class="burbank-brand" style="color: var(--neon-magenta);">MUDO</strong> en la tienda de <span class="burbank-brand">Fortnite</span> <span class="epic-tag">#EpicPartner</span>
           </span>
         </div>
       </div>
       <div class="template-legend-row" style="display: flex; gap: 1.25rem; flex-wrap: wrap; font-family: var(--font-display); font-size: 0.8rem; font-weight: 700; text-transform: uppercase;">
         <div style="display: flex; align-items: center; gap: 0.4rem;">
-          <span style="width: 12px; height: 12px; background: var(--neon-magenta); border: 1.5px solid #000; box-shadow: 2px 2px 0 #000; display: inline-block;"></span>
-          <span id="i18n-legend-missing" style="color: var(--neon-magenta);">FALTANTE (POR CAZAR)</span>
+          <span class="legend-dot legend-dot-missing"></span>
+          <span id="i18n-legend-missing" style="color: var(--neon-magenta);">FALTANTE</span>
         </div>
         <div style="display: flex; align-items: center; gap: 0.4rem;">
-          <span style="width: 12px; height: 12px; background: var(--neon-green); border: 1.5px solid #000; box-shadow: 2px 2px 0 #000; display: inline-block;"></span>
-          <span id="i18n-legend-obtained" style="color: var(--neon-green);">OBTENIDO (CAPTURADO)</span>
+          <span class="legend-dot legend-dot-obtained"></span>
+          <span id="i18n-legend-obtained" style="color: var(--neon-cyan);">OBTENIDO</span>
         </div>
         <div style="display: flex; align-items: center; gap: 0.4rem;">
-          <span style="width: 12px; height: 12px; background: var(--neon-yellow); border: 1.5px solid #000; box-shadow: 2px 2px 0 #000; display: inline-block;"></span>
-          <span id="i18n-legend-maxed" style="color: var(--neon-yellow);">MAXIADO (TESORO 👑)</span>
+          <span class="legend-dot legend-dot-maxed"></span>
+          <span id="i18n-legend-maxed" style="color: var(--neon-gold);">MAXIADO (∞ 👑)</span>
         </div>
       </div>
     </div>
 
-    <!-- Empty State for Season with 0 items (e.g. C7S5 on initial launch) -->
-    <div id="c7s5-empty-state" class="cyber-empty-state" style="display: none;">
-      <div class="empty-state-badge">⚡ MINI TEMPORADA C7S5 ⚡</div>
-      <div class="empty-state-icon">🏴‍☠️</div>
-      <h3 id="i18n-empty-title" class="empty-state-title">PRÓXIMAMENTE // ESPÍRITUS C7S5</h3>
+    <!-- Empty State -->
+    <div id="season-empty-state" class="cyber-empty-state" style="display: none;">
+      <div class="empty-state-badge">∞ <span class="burbank-brand">FORTNITE</span> INFINITO ∞</div>
+      <div class="empty-state-icon">🌌</div>
+      <h3 id="i18n-empty-title" class="empty-state-title">SIN RESULTADOS EN ESTA VISTA</h3>
       <p id="i18n-empty-desc" class="empty-state-desc">
-        Aún no hay espíritus registrados para la nueva mini temporada C7S5. ¡Se agregarán en cuanto estén disponibles en Fortnite!
+        No se encontraron espíritus con los filtros seleccionados. Prueba otra temporada o limpia el buscador.
       </p>
-      <button id="btn-switch-to-c7s4" class="btn-cyber" type="button">
-        <span id="i18n-empty-btn">👉 VER ESPÍRITUS DE C7S4 ({c7s4Count})</span>
+      <button id="btn-switch-to-all" class="btn-cyber" type="button">
+        <span id="i18n-empty-btn">∞ VER TODOS LOS ESPÍRITUS ({sprites.length})</span>
       </button>
     </div>
 
@@ -912,21 +977,19 @@ const c7s5Count = sprites.filter((s) => s.season === 'c7s5').length;
           data-id={sprite.id}
           data-tier={sprite.tier}
           data-season={sprite.season}
+          data-variant-kind={sprite.variantKind}
+          data-variant-es={sprite.variantTagEs}
+          data-variant-en={sprite.variantTagEn}
           data-title-es={sprite.titleEs}
           data-title-en={sprite.titleEn}
           data-title={sprite.titleEs.toLowerCase()}
           data-filename={sprite.filename}
           data-imgsrc={sprite.imageSrc}
         >
-          <!-- Wanted Poster Top Header (Visible on 'unmarked' POR CAZAR status) -->
-          <div class="wanted-poster-top">
-            <span class="wanted-header-text">SE BUSCA</span>
-          </div>
-
           <div class="card-header-overlay">
             <span class="sprite-badge">
-              <span class="status-icon">🔥</span>
-              <span class="status-text">¡ESPÍRITU FALTANTE!</span>
+              <span class="status-icon">✦</span>
+              <span class="status-text">FALTANTE</span>
             </span>
             <div class="checkbox-custom">
               <svg class="check-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" style="display: none;">
@@ -937,13 +1000,14 @@ const c7s5Count = sprites.filter((s) => s.season === 'c7s5').length;
           </div>
 
           <div class="sprite-image-wrapper">
+            <div class="sprite-rift-halo" aria-hidden="true"></div>
             <img 
               src={sprite.imageSrc} 
               alt={sprite.titleEs} 
               width={sprite.imageMetadata.width}
               height={sprite.imageMetadata.height}
               class="sprite-img" 
-              loading={index < 12 ? "eager" : "lazy"}
+              loading={index < 21 ? "eager" : "lazy"}
               decoding="async"
             />
           </div>
@@ -953,14 +1017,11 @@ const c7s5Count = sprites.filter((s) => s.season === 'c7s5').length;
           </div>
 
           <div class="sprite-info">
-            <div class="wanted-dead-alive">VIVO O MUERTO</div>
-            <h3 class="sprite-title">{sprite.titleEs}</h3>
-            <div class="wanted-bounty-footer">
-              <div class="wanted-footer-stamp">
-                <span class="wanted-stamp-lines"></span>
-                <span class="wanted-stamp-label">HUNTERS</span>
-              </div>
+            <div class="sprite-meta-row">
+              <span class={`sprite-variant-chip kind-${sprite.variantKind}`}>{sprite.variantTagEs}</span>
+              <span class="sprite-season-chip">{sprite.season === 'inf-s1' ? '∞ T1' : sprite.season === 'c7s5' ? 'C7·T5' : 'C7·T4'}</span>
             </div>
+            <h3 class="sprite-title">{sprite.titleEs}</h3>
           </div>
         </article>
       ))}
@@ -974,7 +1035,7 @@ const c7s5Count = sprites.filter((s) => s.season === 'c7s5').length;
     <div class="cyber-spinner"></div>
     <h3 id="modal-title" style="font-family: var(--font-hero); font-size: 1.3rem; margin-bottom: 0.5rem; text-transform: uppercase; color: var(--neon-cyan);">GENERANDO PLANTILLA PNG...</h3>
     <p id="modal-desc" style="font-family: var(--font-display); font-size: 1.05rem; font-weight: 800; color: #ffffff; letter-spacing: 1px; text-transform: uppercase; margin-top: 0.5rem; text-shadow: 0 0 10px rgba(0, 242, 254, 0.5);">
-      USA CÓDIGO <span style="color: var(--neon-magenta); text-shadow: 0 0 12px var(--neon-magenta);">MUDO</span> EN LA TIENDA 🛍️⚡
+      USA CÓDIGO <span class="burbank-brand" style="color: var(--neon-magenta); text-shadow: 0 0 12px var(--neon-magenta);">MUDO</span> EN LA TIENDA 🛍️⚡
     </p>
   </div>
 </div>
@@ -1002,23 +1063,27 @@ const c7s5Count = sprites.filter((s) => s.season === 'c7s5').length;
   import html2canvas from 'html2canvas';
   import { saveAs } from 'file-saver';
 
-  // Translations Dictionary
+  // Translations Dictionary — Fortnite Infinito / Fortnite Infinite (∞ | T1 / ∞ | S1)
   const i18nDict: Record<string, Record<string, string>> = {
     es: {
-      docTitle: 'FORTNITE // CAZATESOROS | Plantilla de Espíritus',
-      metaDesc: 'Plantilla interactiva de Espíritus de Fortnite: Cazatesoros con selector de estilos Pop-Art/Mapa/Punk, estado Maxiado y descarga en PNG.',
-      heroTitle: 'CAZATESOROS',
-      navSeason: '🏴‍☠️ CAPÍTULO 7 • MINI TEMPORADA',
-      heroSubtitle: 'CAPÍTULO 7 | MINI TEMPORADA',
-      slogan: 'LA MAYOR AVENTURA DE TODOS LOS TIEMPOS',
-      styleTreasure: 'OFICIAL',
-      styleMap: 'MAPA',
-      promoWindowTitle: 'ARTE PROMO // CAZATESOROS',
-      promoBadge: '⚡ MINI TEMPORADA • CAZATESOROS',
-      estilosLabel: '🎨 ESTILOS DE LA NUEVA TEMPORADA (CLIC PARA CAMBIAR ESTILO Y VER ARTE):',
-      resetPromoBtn: '🏴‍☠️ VER ARTE PROMO PRINCIPAL',
-      templateSeasonTag: 'CAZATESOROS // MINI TEMPORADA',
-      progressTitle: 'PROGRESO DEL TESORO',
+      docTitle: 'FORTNITE INFINITO // ∞ | T1 | Plantilla de Espíritus',
+      metaDesc: 'Plantilla interactiva de Espíritus de Fortnite Infinito (∞ | T1) con filtros del Capítulo 7, estado Maxiado y descarga en PNG.',
+      heroTitle: 'INFINITO',
+      navChip: '∞ INFINITO',
+      navSeason: '∞ | T1 • <span class="burbank-brand">FORTNITE</span> INFINITO',
+      heroSubtitle: 'T1',
+      slogan: 'EL FUTURO TIENE UN COMIENZO',
+      seasonInfS1: '∞ | T1',
+      seasonC7S5: 'CAP. 7 • MINI TEMP.',
+      seasonC7S4: 'CAP. 7 • T4',
+      seasonFilterLabel: 'CAPÍTULO / TEMPORADA:',
+      seasonAll: 'TODAS',
+      seasonNewPill: 'NUEVA',
+      templateSeasonInfS1: '<span class="burbank-brand">FORTNITE</span> INFINITO // TEMPORADA 1',
+      templateSeasonC7S5: 'CAPÍTULO 7 // MINI TEMP. CAZATESOROS',
+      templateSeasonC7S4: 'CAPÍTULO 7 // TEMPORADA 4',
+      templateSeasonAll: '<span class="burbank-brand">FORTNITE</span> INFINITO // COLECCIÓN COMPLETA',
+      progressTitle: 'PROGRESO INFINITO',
       obtainedLabel: 'OBTENIDOS:',
       maxedLabel: 'MAXIADOS:',
       missingLabel: 'FALTANTES:',
@@ -1026,51 +1091,50 @@ const c7s5Count = sprites.filter((s) => s.season === 'c7s5').length;
       tabAll: 'TODOS',
       tabMarked: '✓ OBTENIDOS',
       tabMaxed: '👑 MAXIADOS',
-      tabUnmarked: '🔥 FALTANTES',
-      seasonFilterLabel: 'TEMPORADA:',
-      seasonAll: 'TODAS',
-      seasonNewPill: 'NUEVA',
-      emptyTitle: 'PRÓXIMAMENTE // ESPÍRITUS C7S5',
-      emptyDesc: 'Aún no hay espíritus registrados para la nueva mini temporada C7S5. ¡Se agregarán en cuanto estén disponibles en Fortnite!',
-      emptyBtn: '👉 VER ESPÍRITUS DE C7S4',
+      tabUnmarked: '✦ FALTANTES',
+      emptyTitle: 'SIN RESULTADOS EN ESTA VISTA',
+      emptyDesc: 'No se encontraron espíritus con los filtros seleccionados. Prueba otra temporada o limpia el buscador.',
+      emptyBtn: '∞ VER TODOS LOS ESPÍRITUS',
       btnSelectAll: 'MARCAR OBTENIDOS',
       btnSelectMaxed: 'MARCAR MAXIADOS',
       btnDeselectAll: 'DESMARCAR TODOS',
       searchPlaceholder: 'BUSCAR ESPÍRITU...',
       templateTitle: 'PLANTILLA DE ESPÍRITUS',
-      epicPartnerText: 'Apóyame usando el código <strong style="color: var(--neon-magenta);">MUDO</strong> en la tienda de Fortnite <span class="epic-tag">#EpicPartner</span>',
-      cardHoverTip: '💡 Clic: FALTANTE ➔ OBTENIDO ➔ MAXIADO',
-      missingBadge: '¡POR CAZAR!',
+      epicPartnerText: 'Apóyame usando el código <strong class="burbank-brand" style="color: var(--neon-magenta);">MUDO</strong> en la tienda de <span class="burbank-brand">Fortnite</span> <span class="epic-tag">#EpicPartner</span>',
+      cardHoverTip: '✦ Clic: FALTANTE ➔ OBTENIDO ➔ MAXIADO',
+      missingBadge: 'FALTANTE',
       obtainedBadge: 'OBTENIDO',
       maxedBadge: 'MAXIADO',
-      wantedHeader: 'SE BUSCA',
-      wantedDeadAlive: 'VIVO O MUERTO',
-      legendMissing: 'FALTANTE (POR CAZAR)',
-      legendObtained: 'OBTENIDO (CAPTURADO)',
-      legendMaxed: 'MAXIADO (TESORO 👑)',
-      modalTitle: 'GENERANDO MAPA DE PLANTILLA PNG...',
-      modalDesc: 'USA CÓDIGO <span style="color: var(--neon-magenta); text-shadow: 0 0 12px var(--neon-magenta);">MUDO</span> EN LA TIENDA 🛍️🏴‍☠️',
+      legendMissing: 'FALTANTE',
+      legendObtained: 'OBTENIDO',
+      legendMaxed: 'MAXIADO (∞ 👑)',
+      modalTitle: 'GENERANDO PLANTILLA INFINITO PNG...',
+      modalDesc: 'USA CÓDIGO <span class="burbank-brand" style="color: var(--neon-magenta); text-shadow: 0 0 12px var(--neon-magenta);">MUDO</span> EN LA TIENDA 🛍️∞',
       installApp: 'INSTALAR APP',
-      toastTitle: '🏴‍☠️ GUARDA TU TESORO DE ESPÍRITUS',
+      toastTitle: '∞ GUARDA TU COLECCIÓN INFINITA',
       toastBody: 'Instala esta app en tu pantalla de inicio para acceder en 1 clic y mantener tus espíritus guardados siempre.',
       toastBtn: 'INSTALAR APP 📲',
       toastLater: 'MÁS TARDE'
     },
     en: {
-      docTitle: 'FORTNITE // TREASURE HUNTERS | Sprites Template & Tracker',
-      metaDesc: 'Interactive Fortnite Treasure Hunters Sprites Template & Tracker with Pop-Art/Map/Punk styles, Mastered state, and HD PNG export.',
-      heroTitle: 'TREASURE HUNTERS',
-      navSeason: '🏴‍☠️ CHAPTER 7 • MINI SEASON',
-      heroSubtitle: 'CHAPTER 7 | MINI SEASON',
-      slogan: 'THE GREATEST ADVENTURE OF ALL TIME',
-      styleTreasure: 'OFFICIAL',
-      styleMap: 'MAP',
-      promoWindowTitle: 'PROMO ART // TREASURE HUNTERS',
-      promoBadge: '⚡ MINI SEASON • TREASURE HUNTERS',
-      estilosLabel: '🎨 NEW SEASON ART STYLES (CLICK TO SWITCH THEME & PREVIEW ART):',
-      resetPromoBtn: '🏴‍☠️ VIEW MAIN PROMO ART',
-      templateSeasonTag: 'TREASURE HUNTERS // MINI SEASON',
-      progressTitle: 'TREASURE PROGRESS',
+      docTitle: 'FORTNITE INFINITE // ∞ | S1 | Sprites Template & Tracker',
+      metaDesc: 'Interactive Fortnite Infinite (∞ | S1) Sprites Template & Tracker with Chapter 7 archive filters, Mastered state, and HD PNG export.',
+      heroTitle: 'INFINITE',
+      navChip: '∞ INFINITE',
+      navSeason: '∞ | S1 • <span class="burbank-brand">FORTNITE</span> INFINITE',
+      heroSubtitle: 'S1',
+      slogan: 'THE FUTURE HAS A BEGINNING',
+      seasonInfS1: '∞ | S1',
+      seasonC7S5: 'CH. 7 • MINI SEASON',
+      seasonC7S4: 'CH. 7 • S4',
+      seasonFilterLabel: 'CHAPTER / SEASON:',
+      seasonAll: 'ALL',
+      seasonNewPill: 'NEW',
+      templateSeasonInfS1: '<span class="burbank-brand">FORTNITE</span> INFINITE // SEASON 1',
+      templateSeasonC7S5: 'CHAPTER 7 // TREASURE HUNTERS',
+      templateSeasonC7S4: 'CHAPTER 7 // SEASON 4',
+      templateSeasonAll: '<span class="burbank-brand">FORTNITE</span> INFINITE // FULL COLLECTION',
+      progressTitle: 'INFINITE PROGRESS',
       obtainedLabel: 'OBTAINED:',
       maxedLabel: 'MASTERED:',
       missingLabel: 'MISSING:',
@@ -1078,33 +1142,28 @@ const c7s5Count = sprites.filter((s) => s.season === 'c7s5').length;
       tabAll: 'ALL',
       tabMarked: '✓ OBTAINED',
       tabMaxed: '👑 MASTERED',
-      tabUnmarked: '🔥 MISSING',
-      seasonFilterLabel: 'SEASON:',
-      seasonAll: 'ALL',
-      seasonNewPill: 'NEW',
-      emptyTitle: 'COMING SOON // C7S5 SPRITES',
-      emptyDesc: 'No sprites registered for the new C7S5 mini season yet. They will be added as soon as they drop in Fortnite!',
-      emptyBtn: '👉 VIEW C7S4 SPRITES',
+      tabUnmarked: '✦ MISSING',
+      emptyTitle: 'NO SPRITES FOUND IN THIS VIEW',
+      emptyDesc: 'No sprites match your current filters. Try another chapter/season or clear your search.',
+      emptyBtn: '∞ VIEW ALL SPRITES',
       btnSelectAll: 'MARK OBTAINED',
       btnSelectMaxed: 'MARK MASTERED',
       btnDeselectAll: 'DESELECT ALL',
       searchPlaceholder: 'SEARCH SPRITE...',
       templateTitle: 'SPRITES TEMPLATE',
-      epicPartnerText: 'Support me using code <strong style="color: var(--neon-magenta);">MUDO</strong> in the Fortnite item shop <span class="epic-tag">#EpicPartner</span>',
-      cardHoverTip: '💡 Click: MISSING ➔ OBTAINED ➔ MASTERED',
-      missingBadge: 'BOUNTY TARGET!',
+      epicPartnerText: 'Support me using code <strong class="burbank-brand" style="color: var(--neon-magenta);">MUDO</strong> in the <span class="burbank-brand">Fortnite</span> item shop <span class="epic-tag">#EpicPartner</span>',
+      cardHoverTip: '✦ Click: MISSING ➔ OBTAINED ➔ MASTERED',
+      missingBadge: 'MISSING',
       obtainedBadge: 'OBTAINED',
       maxedBadge: 'MASTERED',
-      wantedHeader: 'WANTED',
-      wantedDeadAlive: 'DEAD OR ALIVE',
-      legendMissing: 'MISSING (BOUNTY)',
-      legendObtained: 'OBTAINED (CAPTURED)',
-      legendMaxed: 'MASTERED (TREASURE 👑)',
-      modalTitle: 'GENERATING PNG TREASURE TEMPLATE...',
-      modalDesc: 'USE CODE <span style="color: var(--neon-magenta); text-shadow: 0 0 12px var(--neon-magenta);">MUDO</span> IN THE ITEM SHOP 🛍️🏴‍☠️',
+      legendMissing: 'MISSING',
+      legendObtained: 'OBTAINED',
+      legendMaxed: 'MASTERED (∞ 👑)',
+      modalTitle: 'GENERATING INFINITE PNG TEMPLATE...',
+      modalDesc: 'USE CODE <span class="burbank-brand" style="color: var(--neon-magenta); text-shadow: 0 0 12px var(--neon-magenta);">MUDO</span> IN THE ITEM SHOP 🛍️∞',
       installApp: 'INSTALL APP',
-      toastTitle: '🏴‍☠️ KEEP YOUR TREASURE SAFE',
-      toastBody: 'Install this app to your home screen for 1-tap access and keep your sprites collection safe.',
+      toastTitle: '∞ KEEP YOUR INFINITE COLLECTION',
+      toastBody: 'Install this app to your home screen for 1-tap access and keep your sprites collection saved.',
       toastBtn: 'INSTALL APP 📲',
       toastLater: 'LATER'
     }
@@ -1112,6 +1171,7 @@ const c7s5Count = sprites.filter((s) => s.season === 'c7s5').length;
 
   // 3-State Storage: 'unmarked' | 'marked' | 'maxed'
   type SpriteState = 'unmarked' | 'marked' | 'maxed';
+  type SeasonFilter = 'inf-s1' | 'c7s5' | 'c7s4' | 'all';
   const STORAGE_KEY_V2 = 'fortnite_sprites_state_v2';
   let spriteStates = new Map<string, SpriteState>();
 
@@ -1128,7 +1188,6 @@ const c7s5Count = sprites.filter((s) => s.season === 'c7s5').length;
         });
       }
     } else {
-      // Check legacy v1 state
       const legacy = localStorage.getItem('fortnite_marked_sprites_override_v1');
       if (legacy) {
         const parsed = JSON.parse(legacy);
@@ -1168,13 +1227,16 @@ const c7s5Count = sprites.filter((s) => s.season === 'c7s5').length;
   // Season Filter Elements
   const seasonBtns = document.querySelectorAll<HTMLButtonElement>('.cyber-season-tab');
   const seasonFilterLabelEl = document.getElementById('i18n-season-filter-label');
+  const seasonInfS1El = document.getElementById('i18n-season-infs1');
+  const seasonC7S5El = document.getElementById('i18n-season-c7s5');
+  const seasonC7S4El = document.getElementById('i18n-season-c7s4');
   const seasonAllEl = document.getElementById('i18n-season-all');
   const seasonNewPillEl = document.getElementById('i18n-season-new-pill');
-  const emptyStateEl = document.getElementById('c7s5-empty-state');
+  const emptyStateEl = document.getElementById('season-empty-state');
   const emptyTitleEl = document.getElementById('i18n-empty-title');
   const emptyDescEl = document.getElementById('i18n-empty-desc');
   const emptyBtnEl = document.getElementById('i18n-empty-btn');
-  const btnSwitchToC7s4 = document.getElementById('btn-switch-to-c7s4');
+  const btnSwitchToAll = document.getElementById('btn-switch-to-all');
 
   const btnSelectAll = document.getElementById('btn-select-all');
   const btnSelectMaxed = document.getElementById('btn-select-maxed');
@@ -1185,9 +1247,29 @@ const c7s5Count = sprites.filter((s) => s.season === 'c7s5').length;
   const modalTitle = document.getElementById('modal-title');
   const modalDesc = document.getElementById('modal-desc');
 
-  let currentSeason: 'c7s5' | 'c7s4' | 'all' = 'c7s5';
+  let currentSeason: SeasonFilter = 'inf-s1';
   let currentFilter = 'all';
   let currentSearch = '';
+
+  function updateTemplateSeasonEyebrow() {
+    const t = i18nDict[currentLang] || i18nDict['es'];
+    const tmplSeasonTagEl = document.getElementById('i18n-template-season-tag');
+    const eyebrowBadgeEl = document.querySelector<HTMLElement>('.eyebrow-infinity-badge');
+
+    if (currentSeason === 'inf-s1') {
+      if (tmplSeasonTagEl) tmplSeasonTagEl.innerHTML = t.templateSeasonInfS1;
+      if (eyebrowBadgeEl) eyebrowBadgeEl.textContent = t.seasonInfS1;
+    } else if (currentSeason === 'c7s5') {
+      if (tmplSeasonTagEl) tmplSeasonTagEl.innerHTML = t.templateSeasonC7S5;
+      if (eyebrowBadgeEl) eyebrowBadgeEl.textContent = currentLang === 'es' ? 'C7 · T5' : 'C7 · S5';
+    } else if (currentSeason === 'c7s4') {
+      if (tmplSeasonTagEl) tmplSeasonTagEl.innerHTML = t.templateSeasonC7S4;
+      if (eyebrowBadgeEl) eyebrowBadgeEl.textContent = currentLang === 'es' ? 'C7 · T4' : 'C7 · S4';
+    } else {
+      if (tmplSeasonTagEl) tmplSeasonTagEl.innerHTML = t.templateSeasonAll;
+      if (eyebrowBadgeEl) eyebrowBadgeEl.textContent = '∞ + C7';
+    }
+  }
 
   // Apply Language to DOM
   function applyLanguage(lang: string) {
@@ -1222,11 +1304,15 @@ const c7s5Count = sprites.filter((s) => s.season === 'c7s5').length;
     const twDescEl = document.querySelector('meta[name="twitter:description"]');
     if (twDescEl && t.metaDesc) twDescEl.setAttribute('content', t.metaDesc);
 
+    const altCopy = lang === 'es'
+      ? 'Plantilla interactiva de Espíritus de Fortnite Infinito'
+      : 'Interactive Fortnite Infinite Sprites Template & Tracker';
+
     const ogImgAltEl = document.querySelector('meta[property="og:image:alt"]');
-    if (ogImgAltEl) ogImgAltEl.setAttribute('content', lang === 'es' ? 'Plantilla interactiva de Espíritus de Fortnite: Cazatesoros' : 'Interactive Fortnite Treasure Hunters Sprites Template & Tracker');
+    if (ogImgAltEl) ogImgAltEl.setAttribute('content', altCopy);
 
     const twImgAltEl = document.querySelector('meta[name="twitter:image:alt"]');
-    if (twImgAltEl) twImgAltEl.setAttribute('content', lang === 'es' ? 'Plantilla interactiva de Espíritus de Fortnite: Cazatesoros' : 'Interactive Fortnite Treasure Hunters Sprites Template & Tracker');
+    if (twImgAltEl) twImgAltEl.setAttribute('content', altCopy);
 
     // Update JSON-LD Structured Data script
     const jsonLdEl = document.querySelector('script[type="application/ld+json"]');
@@ -1259,48 +1345,24 @@ const c7s5Count = sprites.filter((s) => s.season === 'c7s5').length;
     if (btnEs) btnEs.classList.toggle('active', lang === 'es');
     if (btnEn) btnEn.classList.toggle('active', lang === 'en');
 
-    // Hero title: CAZATESOROS / TREASURE HUNTERS
-    const glitchTitle = document.querySelector<HTMLElement>('.glitch-title');
-    if (glitchTitle) {
-      if (glitchTitle.classList.contains('title-font-cubic')) {
-        glitchTitle.textContent = lang === 'es' ? 'cazatesoros' : 'treasure hunters';
-      } else if (glitchTitle.classList.contains('title-font-verypunk')) {
-        glitchTitle.textContent = lang === 'es' ? 'CAZATeSOROS' : 'TREASuRE HunTERS';
-      } else {
-        glitchTitle.textContent = t.heroTitle;
-      }
-      glitchTitle.setAttribute('data-text', glitchTitle.textContent || t.heroTitle);
+    // Hero title: INFINITO / INFINITE
+    const heroTitle = document.querySelector<HTMLElement>('.infinite-main-title');
+    if (heroTitle) {
+      heroTitle.textContent = t.heroTitle;
+      heroTitle.setAttribute('data-text', t.heroTitle);
     }
 
     const navSeason = document.getElementById('nav-season-text');
-    if (navSeason) navSeason.textContent = t.navSeason;
+    if (navSeason) navSeason.innerHTML = t.navSeason;
+
+    const navChip = document.getElementById('nav-infinity-chip');
+    if (navChip && t.navChip) navChip.textContent = t.navChip;
 
     const heroSub = document.getElementById('hero-subtitle-text');
     if (heroSub) heroSub.textContent = t.heroSubtitle;
 
     const heroSlogan = document.getElementById('hero-slogan-pill');
     if (heroSlogan) heroSlogan.textContent = t.slogan;
-
-    const styleTreasureEl = document.getElementById('i18n-style-treasure');
-    if (styleTreasureEl && t.styleTreasure) styleTreasureEl.textContent = t.styleTreasure;
-
-    const styleMapEl = document.getElementById('i18n-style-map');
-    if (styleMapEl && t.styleMap) styleMapEl.textContent = t.styleMap;
-
-    const promoWinTitleEl = document.getElementById('i18n-promo-window-title');
-    if (promoWinTitleEl && t.promoWindowTitle) promoWinTitleEl.textContent = t.promoWindowTitle;
-
-    const promoBadgeEl = document.getElementById('i18n-promo-badge');
-    if (promoBadgeEl && t.promoBadge) promoBadgeEl.textContent = t.promoBadge;
-
-    const estilosLabelEl = document.getElementById('i18n-estilos-label');
-    if (estilosLabelEl && t.estilosLabel) estilosLabelEl.textContent = t.estilosLabel;
-
-    const resetPromoBtnEl = document.getElementById('btn-reset-promo-art');
-    if (resetPromoBtnEl && t.resetPromoBtn) resetPromoBtnEl.textContent = t.resetPromoBtn;
-
-    const tmplSeasonTagEl = document.getElementById('i18n-template-season-tag');
-    if (tmplSeasonTagEl && t.templateSeasonTag) tmplSeasonTagEl.textContent = t.templateSeasonTag;
 
     const progTitle = document.getElementById('i18n-progress-title');
     if (progTitle) progTitle.textContent = t.progressTitle;
@@ -1330,13 +1392,15 @@ const c7s5Count = sprites.filter((s) => s.season === 'c7s5').length;
     if (tabUnmarked) tabUnmarked.textContent = t.tabUnmarked;
 
     if (seasonFilterLabelEl && t.seasonFilterLabel) seasonFilterLabelEl.textContent = t.seasonFilterLabel;
+    if (seasonInfS1El && t.seasonInfS1) seasonInfS1El.textContent = t.seasonInfS1;
+    if (seasonC7S5El && t.seasonC7S5) seasonC7S5El.textContent = t.seasonC7S5;
+    if (seasonC7S4El && t.seasonC7S4) seasonC7S4El.textContent = t.seasonC7S4;
     if (seasonAllEl && t.seasonAll) seasonAllEl.textContent = t.seasonAll;
     if (seasonNewPillEl && t.seasonNewPill) seasonNewPillEl.textContent = t.seasonNewPill;
     if (emptyTitleEl && t.emptyTitle) emptyTitleEl.textContent = t.emptyTitle;
     if (emptyDescEl && t.emptyDesc) emptyDescEl.textContent = t.emptyDesc;
     if (emptyBtnEl && t.emptyBtn) {
-      const count4 = cardRefs.filter(c => c.season === 'c7s4').length;
-      emptyBtnEl.textContent = `${t.emptyBtn} (${count4})`;
+      emptyBtnEl.textContent = `${t.emptyBtn} (${cardRefs.length})`;
     }
 
     const btnSelAll = document.getElementById('btn-select-all');
@@ -1380,20 +1444,28 @@ const c7s5Count = sprites.filter((s) => s.season === 'c7s5').length;
     const toastLaterEl = document.getElementById('i18n-toast-later');
     if (toastLaterEl) toastLaterEl.textContent = t.toastLater;
 
-    // Update card titles, tooltips and attributes using pre-cached references
+    updateTemplateSeasonEyebrow();
+
+    // Update card titles, tooltips, variant chips, and season chips
     cardRefs.forEach((ref) => {
       const text = lang === 'en' ? ref.titleEnRaw : ref.titleEsRaw;
       if (ref.cardTitleEl) ref.cardTitleEl.textContent = text;
       ref.card.dataset.title = text.toLowerCase();
       if (ref.hoverTipEl) ref.hoverTipEl.textContent = t.cardHoverTip;
-      if (ref.wantedHeaderEl && t.wantedHeader) ref.wantedHeaderEl.textContent = t.wantedHeader;
-      if (ref.wantedDeadAliveEl && t.wantedDeadAlive) ref.wantedDeadAliveEl.textContent = t.wantedDeadAlive;
+      if (ref.variantChipEl) {
+        ref.variantChipEl.textContent = lang === 'en' ? ref.variantEn : ref.variantEs;
+      }
+      if (ref.seasonChipEl) {
+        if (ref.season === 'inf-s1') ref.seasonChipEl.textContent = lang === 'en' ? '∞ S1' : '∞ T1';
+        else if (ref.season === 'c7s5') ref.seasonChipEl.textContent = lang === 'en' ? 'C7·S5' : 'C7·T5';
+        else ref.seasonChipEl.textContent = lang === 'en' ? 'C7·S4' : 'C7·T4';
+      }
     });
 
     updateUI();
   }
 
-  // Pre-cache card DOM references once to avoid 600+ querySelector calls per interaction
+  // Pre-cache card DOM references once for snappy interactions
   interface CardRef {
     card: HTMLElement;
     id: string;
@@ -1402,11 +1474,13 @@ const c7s5Count = sprites.filter((s) => s.season === 'c7s5').length;
     titleEnRaw: string;
     titleEsLower: string;
     titleEnLower: string;
+    variantEs: string;
+    variantEn: string;
     searchKeywords: string;
     cardTitleEl: HTMLElement | null;
     hoverTipEl: HTMLElement | null;
-    wantedHeaderEl: HTMLElement | null;
-    wantedDeadAliveEl: HTMLElement | null;
+    variantChipEl: HTMLElement | null;
+    seasonChipEl: HTMLElement | null;
     badgeText: HTMLElement | null;
     badgeIcon: HTMLElement | null;
     checkIcon: HTMLElement | null;
@@ -1419,8 +1493,25 @@ const c7s5Count = sprites.filter((s) => s.season === 'c7s5').length;
     const season = card.dataset.season || 'c7s4';
     const titleEsRaw = card.getAttribute('data-title-es') || '';
     const titleEnRaw = card.getAttribute('data-title-en') || titleEsRaw;
+    const variantEs = card.getAttribute('data-variant-es') || '';
+    const variantEn = card.getAttribute('data-variant-en') || variantEs;
 
     let searchKeywords = id.toLowerCase();
+    // Fortnite Infinite (∞ | S1) Search Keywords
+    if (searchKeywords.includes('sprite_infinity_')) searchKeywords += ' fin infinity infinito flecha arrow';
+    if (searchKeywords.includes('sprite_nox_')) searchKeywords += ' nox hope gato cat cooldown special out of time fuera de tiempo';
+    if (searchKeywords.includes('sprite_assassin_')) searchKeywords += ' dirk assassin asesino capucha ninja sigilo cloak';
+    if (searchKeywords.includes('sprite_commando_')) searchKeywords += ' cammo commando comando militar gorra municion ammo';
+    if (searchKeywords.includes('sprite_knight_')) searchKeywords += ' maddival knight caballero oscuro armadura casco shield';
+    if (searchKeywords.includes('sprite_burdee_')) searchKeywords += ' burdie burdee pollito pajaro birdie amarillo curacion';
+    if (searchKeywords.includes('sprite_durr_')) searchKeywords += ' durry durrry durr hamburguesa burger comida food';
+    if (searchKeywords.includes('sprite_dr_')) searchKeywords += ' stitchup dr doctor medico curacion salud health';
+    if (searchKeywords.includes('sprite_motorhead_')) searchKeywords += ' fixem motorhead mecanico herramienta llave vehiculo';
+    if (searchKeywords.includes('sprite_owl_')) searchKeywords += ' specks owl buho búho lentes libro xp magico';
+    if (searchKeywords.includes('_infinite_')) searchKeywords += ' infinito infinite prismatico cosmico';
+    if (searchKeywords.includes('_special_')) searchKeywords += ' especial special out of time fuera de tiempo evento';
+
+    // C7S5 Search Keywords
     if (searchKeywords.includes('feedjet') || searchKeywords.includes('transponder') || searchKeywords.includes('caracol')) searchKeywords += ' den den mushi caracol luffy one piece transmisor snail';
     if (searchKeywords.includes('peelybones') || searchKeywords.includes('halfpeel') || searchKeywords.includes('bananin')) searchKeywords += ' bananin bananín plátano platano huesudo medio pelado peely halfpeel';
     if (searchKeywords.includes('compass') || searchKeywords.includes('wayfinder') || searchKeywords.includes('orientador')) searchKeywords += ' brujula brújula wayfinder orientador';
@@ -1450,11 +1541,13 @@ const c7s5Count = sprites.filter((s) => s.season === 'c7s5').length;
       titleEnRaw,
       titleEsLower: titleEsRaw.toLowerCase(),
       titleEnLower: titleEnRaw.toLowerCase(),
+      variantEs,
+      variantEn,
       searchKeywords,
       cardTitleEl: card.querySelector<HTMLElement>('.sprite-title'),
       hoverTipEl: card.querySelector<HTMLElement>('.hover-tip-text'),
-      wantedHeaderEl: card.querySelector<HTMLElement>('.wanted-header-text'),
-      wantedDeadAliveEl: card.querySelector<HTMLElement>('.wanted-dead-alive'),
+      variantChipEl: card.querySelector<HTMLElement>('.sprite-variant-chip'),
+      seasonChipEl: card.querySelector<HTMLElement>('.sprite-season-chip'),
       badgeText: card.querySelector<HTMLElement>('.status-text'),
       badgeIcon: card.querySelector<HTMLElement>('.status-icon'),
       checkIcon: card.querySelector<HTMLElement>('.check-icon'),
@@ -1464,7 +1557,7 @@ const c7s5Count = sprites.filter((s) => s.season === 'c7s5').length;
     return ref;
   });
 
-  function syncSingleCardDOM(ref: CardRef, t: Record<string, string>, searchNormalized: string) {
+  function syncSingleCardDOM(ref: CardRef, t: Record<string, string>, searchNormalized: string): boolean {
     const state = spriteStates.get(ref.id) || 'unmarked';
     const { card, badgeText, badgeIcon, checkIcon, starIcon } = ref;
 
@@ -1485,7 +1578,7 @@ const c7s5Count = sprites.filter((s) => s.season === 'c7s5').length;
     } else {
       card.classList.add('unmarked');
       if (badgeText) badgeText.textContent = t.missingBadge;
-      if (badgeIcon) badgeIcon.textContent = '🔥';
+      if (badgeIcon) badgeIcon.textContent = '✦';
       if (checkIcon) checkIcon.style.display = 'none';
       if (starIcon) starIcon.style.display = 'none';
     }
@@ -1508,6 +1601,7 @@ const c7s5Count = sprites.filter((s) => s.season === 'c7s5').length;
     if (card.style.display !== nextDisplay) {
       card.style.display = nextDisplay;
     }
+    return shouldShow;
   }
 
   let saveTimer: ReturnType<typeof setTimeout> | null = null;
@@ -1526,7 +1620,7 @@ const c7s5Count = sprites.filter((s) => s.season === 'c7s5').length;
     }, 120);
   }
 
-  function updateStatsCounters() {
+  function updateStatsCounters(visibleCount?: number) {
     const seasonCards = cardRefs.filter((ref) => currentSeason === 'all' || ref.season === currentSeason);
     const total = seasonCards.length;
     let markedCount = 0;
@@ -1552,26 +1646,29 @@ const c7s5Count = sprites.filter((s) => s.season === 'c7s5').length;
     if (filterMaxedCountEl) filterMaxedCountEl.textContent = maxedCount.toString();
     if (filterUnmarkedCountEl) filterUnmarkedCountEl.textContent = unmarkedCount.toString();
 
-    if (emptyStateEl) {
-      emptyStateEl.style.display = total === 0 ? 'flex' : 'none';
+    if (emptyStateEl && typeof visibleCount === 'number') {
+      emptyStateEl.style.display = visibleCount === 0 ? 'flex' : 'none';
     }
 
     scheduleSaveState();
   }
 
-  // Update all UI Cards and Statistics (used on filter/search/bulk actions)
+  // Update all UI Cards and Statistics
   function updateUI() {
     const t = i18nDict[currentLang] || i18nDict['es'];
     const searchNormalized = currentSearch.trim().toLowerCase();
+    let visibleCount = 0;
 
     cardRefs.forEach((ref) => {
-      syncSingleCardDOM(ref, t, searchNormalized);
+      if (syncSingleCardDOM(ref, t, searchNormalized)) {
+        visibleCount++;
+      }
     });
 
-    updateStatsCounters();
+    updateStatsCounters(visibleCount);
   }
 
-  // Web Audio API Synthesizer for Zero-Latency Retro Sound Effects
+  // Web Audio API Synthesizer — Cosmic Prismatic Rift Audio Feedback
   let audioCtx: AudioContext | null = null;
 
   function getAudioContext(): AudioContext {
@@ -1585,177 +1682,91 @@ const c7s5Count = sprites.filter((s) => s.season === 'c7s5').length;
     return audioCtx;
   }
 
-  // 1. Pirate Cutlass Slash + Gold Doubloon / Belly Coin Clink for OBTENIDO (CAZADO)
+  // 1. Prismatic Rift Lock Chime for OBTENIDO
   function playObtainedSound() {
     try {
       const ctx = getAudioContext();
       const now = ctx.currentTime;
-
-      // A) Quick metallic sword/cutlass unsheathe swish
-      const swishOsc = ctx.createOscillator();
-      const swishGain = ctx.createGain();
-      swishOsc.type = 'triangle';
-      swishOsc.frequency.setValueAtTime(950, now);
-      swishOsc.frequency.exponentialRampToValueAtTime(2800, now + 0.055);
-      swishGain.gain.setValueAtTime(0.06, now);
-      swishGain.gain.exponentialRampToValueAtTime(0.001, now + 0.06);
-      swishOsc.connect(swishGain);
-      swishGain.connect(ctx.destination);
-      swishOsc.start(now);
-      swishOsc.stop(now + 0.06);
-
-      // B) Double Gold Doubloon / Belly Coin Clink (Metallic Harmonic Bell Ring)
-      const coinHits = [
-        { time: now + 0.04, f1: 2093.0, f2: 3135.96, dur: 0.18 }, // First gold coin clink
-        { time: now + 0.11, f1: 2637.02, f2: 4186.01, dur: 0.28 } // Second higher gold coin ring
+      const notes = [
+        { freq: 659.25, t: now, dur: 0.14 },        // E5
+        { freq: 987.77, t: now + 0.055, dur: 0.22 } // B5
       ];
-
-      coinHits.forEach((coin) => {
-        [coin.f1, coin.f2].forEach((freq, idx) => {
-          const osc = ctx.createOscillator();
-          const gain = ctx.createGain();
-          osc.type = 'sine';
-          osc.frequency.setValueAtTime(freq, coin.time);
-          gain.gain.setValueAtTime(idx === 0 ? 0.11 : 0.06, coin.time);
-          gain.gain.exponentialRampToValueAtTime(0.001, coin.time + coin.dur);
-          osc.connect(gain);
-          gain.connect(ctx.destination);
-          osc.start(coin.time);
-          osc.stop(coin.time + coin.dur);
-        });
+      notes.forEach((n) => {
+        const osc = ctx.createOscillator();
+        const sub = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = 'sine';
+        sub.type = 'triangle';
+        osc.frequency.setValueAtTime(n.freq, n.t);
+        sub.frequency.setValueAtTime(n.freq * 2, n.t);
+        gain.gain.setValueAtTime(0.001, n.t);
+        gain.gain.linearRampToValueAtTime(0.09, n.t + 0.015);
+        gain.gain.exponentialRampToValueAtTime(0.001, n.t + n.dur);
+        osc.connect(gain);
+        sub.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start(n.t);
+        sub.start(n.t);
+        osc.stop(n.t + n.dur);
+        sub.stop(n.t + n.dur);
       });
     } catch (e) {}
   }
 
-  // 2. One Piece / Grand Line Pirate Treasure Chest Fanfare for MAXIADO (TESORO LEGENDARIO)
-  function playMaxed1UpSound() {
+  // 2. Infinite Cosmic Ascension Chord for MAXIADO
+  function playMaxedSound() {
     try {
       const ctx = getAudioContext();
       const now = ctx.currentTime;
-
-      // Triumphant Pirate Brass / Accordion Sea-Shanty Fanfare (D5 -> F5 -> G5 -> A5 -> G5 -> A5 -> D6!)
-      const fanfareNotes = [
-        { freq: 587.33, duration: 0.085, gap: 0.09 },  // D5
-        { freq: 698.46, duration: 0.085, gap: 0.09 },  // F5
-        { freq: 783.99, duration: 0.085, gap: 0.09 },  // G5
-        { freq: 880.00, duration: 0.13,  gap: 0.14 },  // A5
-        { freq: 783.99, duration: 0.075, gap: 0.08 },  // G5
-        { freq: 880.00, duration: 0.075, gap: 0.08 },  // A5
-        { freq: 1174.66, duration: 0.34, gap: 0.35 }   // D6 (Grand Treasure Finale!)
-      ];
-
-      let noteTime = now;
-      fanfareNotes.forEach((note, idx) => {
-        // Warm brass lead + octave harmonic
-        const oscLead = ctx.createOscillator();
-        const oscHarm = ctx.createOscillator();
-        const filter = ctx.createBiquadFilter();
-        const gain = ctx.createGain();
-
-        oscLead.type = 'sawtooth';
-        oscHarm.type = 'triangle';
-        oscLead.frequency.setValueAtTime(note.freq, noteTime);
-        oscHarm.frequency.setValueAtTime(note.freq * 0.5, noteTime);
-
-        filter.type = 'lowpass';
-        filter.frequency.setValueAtTime(2400, noteTime);
-
-        const peakGain = idx === fanfareNotes.length - 1 ? 0.13 : 0.095;
-        gain.gain.setValueAtTime(0.01, noteTime);
-        gain.gain.linearRampToValueAtTime(peakGain, noteTime + 0.015);
-        gain.gain.exponentialRampToValueAtTime(0.001, noteTime + note.duration);
-
-        oscLead.connect(filter);
-        oscHarm.connect(filter);
-        filter.connect(gain);
-        gain.connect(ctx.destination);
-
-        oscLead.start(noteTime);
-        oscHarm.start(noteTime);
-        oscLead.stop(noteTime + note.duration);
-        oscHarm.stop(noteTime + note.duration);
-
-        noteTime += note.gap;
-      });
-
-      // Sparkling Gold Treasure Shimmer at the end of the fanfare
-      const shimmerStart = now + 0.52;
-      [2349.32, 2959.96, 3520.0, 4698.63].forEach((freq, i) => {
+      const arpeggio = [523.25, 659.25, 783.99, 1046.5, 1318.51, 1567.98];
+      arpeggio.forEach((freq, idx) => {
+        const t = now + idx * 0.048;
         const osc = ctx.createOscillator();
+        const shimmer = ctx.createOscillator();
         const gain = ctx.createGain();
-        const t = shimmerStart + i * 0.045;
-        osc.type = 'sine';
+        osc.type = 'triangle';
+        shimmer.type = 'sine';
         osc.frequency.setValueAtTime(freq, t);
-        gain.gain.setValueAtTime(0.06, t);
-        gain.gain.exponentialRampToValueAtTime(0.001, t + 0.22);
+        shimmer.frequency.setValueAtTime(freq * 1.5, t);
+        gain.gain.setValueAtTime(0.001, t);
+        gain.gain.linearRampToValueAtTime(0.085, t + 0.015);
+        gain.gain.exponentialRampToValueAtTime(0.001, t + 0.32);
         osc.connect(gain);
+        shimmer.connect(gain);
         gain.connect(ctx.destination);
         osc.start(t);
-        osc.stop(t + 0.22);
+        shimmer.start(t);
+        osc.stop(t + 0.34);
+        shimmer.stop(t + 0.34);
       });
     } catch (e) {}
   }
 
-  // 3. One Piece "DON!!" (どん!!) Taiko Drum + Wanted Poster Paper Slap for returning to POR CAZAR
-  function playGameOverSound() {
+  // 3. Soft Zero-Point Phase Downsweep for returning to FALTANTE
+  function playUnmarkSound() {
     try {
       const ctx = getAudioContext();
       const now = ctx.currentTime;
-
-      // A) Crisp Parchment Poster Slap (Noise burst filtered around 1.1kHz)
-      const bufferSize = Math.floor(ctx.sampleRate * 0.055);
-      const noiseBuffer = ctx.createBuffer(1, bufferSize, ctx.sampleRate);
-      const data = noiseBuffer.getChannelData(0);
-      for (let i = 0; i < bufferSize; i++) {
-        data[i] = (Math.random() * 2 - 1) * Math.exp(-i / (bufferSize * 0.35));
-      }
-      const noise = ctx.createBufferSource();
-      noise.buffer = noiseBuffer;
-      const bandpass = ctx.createBiquadFilter();
-      bandpass.type = 'bandpass';
-      bandpass.frequency.setValueAtTime(1100, now);
-      bandpass.Q.setValueAtTime(1.8, now);
-      const noiseGain = ctx.createGain();
-      noiseGain.gain.setValueAtTime(0.18, now);
-      noiseGain.gain.exponentialRampToValueAtTime(0.001, now + 0.055);
-      noise.connect(bandpass);
-      bandpass.connect(noiseGain);
-      noiseGain.connect(ctx.destination);
-      noise.start(now);
-
-      // B) Iconic Deep "DON!!" Taiko Drum / Pirate Cannon Impact
-      const drumOsc = ctx.createOscillator();
-      const subOsc = ctx.createOscillator();
-      const drumGain = ctx.createGain();
-
-      drumOsc.type = 'triangle';
-      subOsc.type = 'sine';
-
-      drumOsc.frequency.setValueAtTime(145, now);
-      drumOsc.frequency.exponentialRampToValueAtTime(46, now + 0.28);
-
-      subOsc.frequency.setValueAtTime(92, now);
-      subOsc.frequency.exponentialRampToValueAtTime(36, now + 0.32);
-
-      drumGain.gain.setValueAtTime(0.22, now);
-      drumGain.gain.exponentialRampToValueAtTime(0.001, now + 0.34);
-
-      drumOsc.connect(drumGain);
-      subOsc.connect(drumGain);
-      drumGain.connect(ctx.destination);
-
-      drumOsc.start(now);
-      subOsc.start(now);
-      drumOsc.stop(now + 0.34);
-      subOsc.stop(now + 0.34);
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = 'sine';
+      osc.frequency.setValueAtTime(420, now);
+      osc.frequency.exponentialRampToValueAtTime(140, now + 0.16);
+      gain.gain.setValueAtTime(0.09, now);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + 0.17);
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start(now);
+      osc.stop(now + 0.18);
     } catch (e) {}
   }
 
-  // Helper to spawn lightweight golden sparks burst on MAXIADO state
-  function triggerGoldenSparks(card: HTMLElement) {
-    const particleCount = 8;
+  // Prismatic Cosmic Sparks Burst on MAXIADO state
+  function triggerCosmicSparks(card: HTMLElement) {
+    const particleCount = 10;
     const frag = document.createDocumentFragment();
     const sparks: HTMLSpanElement[] = [];
+    const colors = ['#00e5ff', '#b86bff', '#ff47c2', '#ffd859', '#ffffff'];
 
     for (let i = 0; i < particleCount; i++) {
       const spark = document.createElement('span');
@@ -1766,9 +1777,10 @@ const c7s5Count = sprites.filter((s) => s.season === 'c7s5').length;
       spark.style.height = `${size}px`;
       spark.style.left = `calc(50% - ${size / 2}px)`;
       spark.style.top = `calc(50% - ${size / 2}px)`;
+      spark.style.background = colors[i % colors.length];
 
       const angle = (Math.PI * 2 * i) / particleCount + (Math.random() - 0.5) * 0.4;
-      const distance = Math.random() * 80 + 35;
+      const distance = Math.random() * 85 + 35;
       const tx = Math.cos(angle) * distance;
       const ty = Math.sin(angle) * distance;
       const rot = (Math.random() - 0.5) * 180;
@@ -1787,7 +1799,7 @@ const c7s5Count = sprites.filter((s) => s.season === 'c7s5').length;
     }, 520);
   }
 
-  // Event Delegation on Grid: updates ONLY the clicked card instead of all 162 cards
+  // Event Delegation on Grid
   const spriteGridEl = document.getElementById('sprite-grid');
   if (spriteGridEl) {
     spriteGridEl.addEventListener('click', (e) => {
@@ -1810,38 +1822,44 @@ const c7s5Count = sprites.filter((s) => s.season === 'c7s5').length;
         playObtainedSound();
       } else if (currentState === 'marked') {
         spriteStates.set(ref.id, 'maxed');
-        triggerGoldenSparks(card);
-        playMaxed1UpSound();
+        triggerCosmicSparks(card);
+        playMaxedSound();
       } else {
         spriteStates.delete(ref.id);
-        playGameOverSound();
+        playUnmarkSound();
       }
 
       const t = i18nDict[currentLang] || i18nDict['es'];
       syncSingleCardDOM(ref, t, currentSearch.trim().toLowerCase());
-      updateStatsCounters();
+      const visibleNow = cardRefs.filter((r) => r.card.style.display !== 'none').length;
+      updateStatsCounters(visibleNow);
     });
   }
 
-  // Season Filter Buttons
-  function setSeason(season: 'c7s5' | 'c7s4' | 'all') {
+  // Chapter & Season Filter Buttons
+  function setSeason(season: SeasonFilter) {
     currentSeason = season;
     seasonBtns.forEach((btn) => {
       btn.classList.toggle('active', btn.dataset.season === season);
     });
+    updateTemplateSeasonEyebrow();
     updateUI();
   }
 
   seasonBtns.forEach((btn) => {
     btn.addEventListener('click', () => {
-      const season = (btn.dataset.season || 'all') as 'c7s5' | 'c7s4' | 'all';
+      const season = (btn.dataset.season || 'inf-s1') as SeasonFilter;
       setSeason(season);
     });
   });
 
-  if (btnSwitchToC7s4) {
-    btnSwitchToC7s4.addEventListener('click', () => {
-      setSeason('c7s4');
+  if (btnSwitchToAll) {
+    btnSwitchToAll.addEventListener('click', () => {
+      currentFilter = 'all';
+      currentSearch = '';
+      if (searchInput) searchInput.value = '';
+      filterBtns.forEach((b) => b.classList.toggle('active', b.dataset.filter === 'all'));
+      setSeason('all');
     });
   }
 
@@ -1855,7 +1873,7 @@ const c7s5Count = sprites.filter((s) => s.season === 'c7s5').length;
     });
   });
 
-  // Search Input Handler (Debounced to avoid layout thrashing on fast typing)
+  // Search Input Handler (Debounced)
   let searchDebounceTimer: ReturnType<typeof setTimeout> | null = null;
   if (searchInput) {
     searchInput.addEventListener('input', (e) => {
@@ -1930,8 +1948,6 @@ const c7s5Count = sprites.filter((s) => s.season === 'c7s5').length;
 
         img.addEventListener('load', done);
         img.addEventListener('error', done);
-
-        // Safety fallback timer (max 3 seconds per image)
         setTimeout(done, 3000);
 
         if (img.decode) {
@@ -1967,21 +1983,17 @@ const c7s5Count = sprites.filter((s) => s.season === 'c7s5').length;
       }
 
       try {
-        // Preload and decode all images so offscreen images are fully fetched and rendered before capture
         await ensureAllImagesLoaded(captureArea);
         await new Promise((resolve) => setTimeout(resolve, 200));
 
-        const activeTheme = document.documentElement.dataset.styleTheme || 'treasure';
+        const activeTheme = document.documentElement.dataset.styleTheme || 'infinite';
         const exportBgMap: Record<string, string> = {
-          treasure: '#091426',
-          popart: '#24123b',
-          parchment: '#1b2c47',
-          manga: '#060609',
-          punk: '#1d0b29',
-          bubble: '#1f0c24'
+          infinite: '#06071a',
+          zeropoint: '#040b1e',
+          outoftime: '#0d061f',
+          overdrive: '#09051a'
         };
 
-        // Determine column count and exact target width based on number of visible cards
         const columns = Math.min(Math.max(cardCount, 1), 5);
         let targetWidth = 1240;
         if (columns === 1) targetWidth = 460;
@@ -1991,7 +2003,7 @@ const c7s5Count = sprites.filter((s) => s.season === 'c7s5').length;
         else targetWidth = 1240;
 
         const canvas = await html2canvas(captureArea, {
-          backgroundColor: exportBgMap[activeTheme] || '#091426',
+          backgroundColor: exportBgMap[activeTheme] || '#06071a',
           scale: 2,
           logging: false,
           useCORS: true,
@@ -2001,7 +2013,6 @@ const c7s5Count = sprites.filter((s) => s.season === 'c7s5').length;
           scrollX: 0,
           scrollY: 0,
           onclone: (clonedDoc) => {
-            // Ensure cloned document and body match the target width to prevent mobile viewport clipping
             clonedDoc.documentElement.style.width = `${targetWidth}px`;
             clonedDoc.documentElement.style.minWidth = `${targetWidth}px`;
             clonedDoc.body.style.width = `${targetWidth}px`;
@@ -2026,7 +2037,6 @@ const c7s5Count = sprites.filter((s) => s.season === 'c7s5').length;
               clonedArea.style.padding = '1.75rem';
               clonedArea.style.boxSizing = 'border-box';
 
-              // Top rainbow line spans 100% seamlessly
               const clonedTopBar = clonedArea.querySelector<HTMLElement>('.template-top-rainbow-bar');
               if (clonedTopBar) {
                 clonedTopBar.style.width = '100%';
@@ -2034,7 +2044,6 @@ const c7s5Count = sprites.filter((s) => s.season === 'c7s5').length;
                 clonedTopBar.style.right = '0';
               }
 
-              // Balanced watermark header layout
               const clonedHeader = clonedArea.querySelector<HTMLElement>('.template-watermark-header');
               if (clonedHeader) {
                 clonedHeader.style.display = 'flex';
@@ -2055,7 +2064,6 @@ const c7s5Count = sprites.filter((s) => s.season === 'c7s5').length;
                 clonedLegend.style.alignItems = 'center';
               }
 
-              // Symmetrical grid columns with no blank ghost tracks
               const clonedGrid = clonedArea.querySelector<HTMLElement>('.sprite-grid');
               if (clonedGrid) {
                 clonedGrid.style.display = 'grid';
@@ -2092,7 +2100,7 @@ const c7s5Count = sprites.filter((s) => s.season === 'c7s5').length;
           }
         });
 
-        const mainTitleWord = currentLang === 'es' ? 'cazatesoros' : 'treasure-hunters';
+        const mainTitleWord = currentLang === 'es' ? 'infinito' : 'infinite';
         const seasonSuffix = currentSeason === 'all' ? 'todas' : currentSeason;
         const filterSuffix = currentFilter === 'marked' ? 'obtenidos' : currentFilter === 'maxed' ? 'maxiados' : currentFilter === 'unmarked' ? 'faltantes' : 'todos';
 
@@ -2114,116 +2122,23 @@ const c7s5Count = sprites.filter((s) => s.season === 'c7s5').length;
   document.getElementById('lang-btn-es')?.addEventListener('click', () => applyLanguage('es'));
   document.getElementById('lang-btn-en')?.addEventListener('click', () => applyLanguage('en'));
 
-  // Random Multiverse Style on Entry + Style Shift on Every Click
-  const validThemes = ['treasure', 'popart', 'parchment', 'manga', 'punk', 'bubble'];
-  let currentTheme = validThemes[Math.floor(Math.random() * validThemes.length)];
+  // Fortnite Infinite Cosmic Rift Atmosphere Themes (Click Hero or Season Pill to shift Rift energy!)
+  const validThemes = ['infinite', 'zeropoint', 'outoftime', 'overdrive'];
+  let currentThemeIdx = 0;
 
   function applyStyleTheme(theme: string) {
-    currentTheme = theme;
     document.documentElement.dataset.styleTheme = theme;
   }
 
-  function pickRandomDifferentTheme(): string {
-    const others = validThemes.filter((t) => t !== currentTheme);
-    return others[Math.floor(Math.random() * others.length)];
+  function cycleTheme() {
+    currentThemeIdx = (currentThemeIdx + 1) % validThemes.length;
+    applyStyleTheme(validThemes[currentThemeIdx]);
   }
 
-  // Apply random theme when user enters the page
-  applyStyleTheme(currentTheme);
+  applyStyleTheme(validThemes[0]);
 
-  // Allow switching theme only when clicking the Hero Banner or Season Pill (avoids full-DOM CSS variable recalculation on every card click)
-  document.querySelector('.hero-banner')?.addEventListener('click', () => {
-    applyStyleTheme(pickRandomDifferentTheme());
-  });
-  document.getElementById('nav-season-text')?.addEventListener('click', () => {
-    applyStyleTheme(pickRandomDifferentTheme());
-  });
-
-  // Animated TREASURE HUNTERS Title: Cycles Font & Style Every 5 Seconds when visible
-  const heroMainTitleEl = document.querySelector<HTMLElement>('.treasure-main-title');
-  const titleFontStyles = [
-    'title-font-burbank',
-    'title-font-gold',
-    'title-font-halftone',
-    'title-font-punk',
-    'title-font-bubble',
-    'title-font-blocks',
-    'title-font-popart',
-    'title-font-verypunk',
-    'title-font-graffiti',
-    'title-font-cubic'
-  ];
-  let currentTitleStyleIdx = 0;
-  let titleCycleInterval: ReturnType<typeof setInterval> | null = null;
-  let isHeroTitleVisible = true;
-
-  function cycleHeroTitleStyle() {
-    if (!heroMainTitleEl || !isHeroTitleVisible || document.hidden) return;
-    heroMainTitleEl.classList.remove(...titleFontStyles, 'is-title-morphing');
-
-    currentTitleStyleIdx = (currentTitleStyleIdx + 1) % titleFontStyles.length;
-    const nextClass = titleFontStyles[currentTitleStyleIdx];
-
-    const isEs = currentLang === 'es';
-    if (nextClass === 'title-font-cubic') {
-      heroMainTitleEl.textContent = isEs ? 'cazatesoros' : 'treasure hunters';
-    } else if (nextClass === 'title-font-verypunk') {
-      heroMainTitleEl.textContent = isEs ? 'CAZATeSOROS' : 'TREASuRE HunTERS';
-    } else {
-      heroMainTitleEl.textContent = isEs ? 'CAZATESOROS' : 'TREASURE HUNTERS';
-    }
-    heroMainTitleEl.setAttribute('data-text', heroMainTitleEl.textContent || '');
-
-    heroMainTitleEl.classList.add(nextClass, 'is-title-morphing');
-
-    setTimeout(() => {
-      heroMainTitleEl.classList.remove('is-title-morphing');
-    }, 340);
-  }
-
-  function startTitleCycle() {
-    if (titleCycleInterval !== null) return;
-    titleCycleInterval = setInterval(cycleHeroTitleStyle, 5000);
-  }
-
-  function stopTitleCycle() {
-    if (titleCycleInterval !== null) {
-      clearInterval(titleCycleInterval);
-      titleCycleInterval = null;
-    }
-    heroMainTitleEl?.classList.remove('is-title-morphing');
-  }
-
-  if (heroMainTitleEl) {
-    heroMainTitleEl.classList.add(titleFontStyles[0]);
-
-    if ('IntersectionObserver' in window) {
-      const titleObserver = new IntersectionObserver(
-        (entries) => {
-          entries.forEach((entry) => {
-            isHeroTitleVisible = entry.isIntersecting;
-            if (entry.isIntersecting && !document.hidden) {
-              startTitleCycle();
-            } else {
-              stopTitleCycle();
-            }
-          });
-        },
-        { threshold: 0.1 }
-      );
-      titleObserver.observe(heroMainTitleEl);
-    } else {
-      startTitleCycle();
-    }
-
-    document.addEventListener('visibilitychange', () => {
-      if (document.hidden) {
-        stopTitleCycle();
-      } else if (isHeroTitleVisible) {
-        startTitleCycle();
-      }
-    });
-  }
+  document.querySelector('.hero-banner')?.addEventListener('click', cycleTheme);
+  document.getElementById('nav-season-text')?.addEventListener('click', cycleTheme);
 
   // Initial Language Setup
   applyLanguage(currentLang);
@@ -2297,7 +2212,6 @@ const c7s5Count = sprites.filter((s) => s.season === 'c7s5').length;
         }
         deferredPrompt = null;
       } else {
-        // Fallback info for iOS / browsers without beforeinstallprompt
         alert(currentLang === 'es' 
           ? 'Para instalar en tu móvil:\n• En Safari (iPhone): Toca Compartir (⎋) ➔ "Agregar a inicio"\n• En Android: Toca Opciones (⋮) ➔ "Instalar aplicación"'
           : 'To install on your device:\n• On Safari (iPhone): Tap Share (⎋) ➔ "Add to Home Screen"\n• On Android: Tap Menu (⋮) ➔ "Install app"'
@@ -2306,7 +2220,6 @@ const c7s5Count = sprites.filter((s) => s.season === 'c7s5').length;
     });
   }
 
-  // Trigger toast after 18 seconds of interaction if not previously dismissed
   const isDismissed = localStorage.getItem(TOAST_DISMISSED_KEY) === 'true';
   if (!isDismissed) {
     setTimeout(() => {

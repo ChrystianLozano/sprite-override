@@ -1,8 +1,35 @@
-export type SeasonId = 'c7s4' | 'c7s5';
+export type SeasonId = 'inf-s1' | 'c7s5' | 'c7s4';
+
+/**
+ * List of all 21 sprites from Fortnite Infinite Season 1 (∞ | S1 / ∞ | T1).
+ * Any newly added sprite not in C7S4 or C7S5 defaults to 'inf-s1'.
+ */
+export const INF_S1_FILENAMES = new Set<string>([
+  'T_Icon_BR_Creature_Sprite_Assassin_L.webp',
+  'T_Icon_BR_Creature_Sprite_Assassin_Infinite_L.webp',
+  'T_Icon_BR_Creature_Sprite_Burdee_L.webp',
+  'T_Icon_BR_Creature_Sprite_Burdee_Infinite_L.webp',
+  'T_Icon_BR_Creature_Sprite_Commando_L.webp',
+  'T_Icon_BR_Creature_Sprite_Commando_Infinite_L.webp',
+  'T_Icon_BR_Creature_Sprite_Dr_L.webp',
+  'T_Icon_BR_Creature_Sprite_Dr_Infinite_L.webp',
+  'T_Icon_BR_Creature_Sprite_Durr_L.webp',
+  'T_Icon_BR_Creature_Sprite_Durr_Infinite_L.webp',
+  'T_Icon_BR_Creature_Sprite_Infinity_L.webp',
+  'T_Icon_BR_Creature_Sprite_Infinity_Infinite_L.webp',
+  'T_Icon_BR_Creature_Sprite_Knight_L.webp',
+  'T_Icon_BR_Creature_Sprite_Knight_Infinite_L.webp',
+  'T_Icon_BR_Creature_Sprite_Motorhead_L.webp',
+  'T_Icon_BR_Creature_Sprite_Motorhead_Infinite_L.webp',
+  'T_Icon_BR_Creature_Sprite_Nox_L.webp',
+  'T_Icon_BR_Creature_Sprite_Nox_Infinite_L.webp',
+  'T_Icon_BR_Creature_Sprite_Nox_Special_L.webp',
+  'T_Icon_BR_Creature_Sprite_Owl_L.webp',
+  'T_Icon_BR_Creature_Sprite_Owl_Infinite_L.webp',
+]);
 
 /**
  * List of all 162 sprites from Fortnite Chapter 7 Season 4 (C7S4).
- * Any newly added sprite not in this set defaults to C7S5 (the new mini season).
  */
 export const C7S4_FILENAMES = new Set<string>([
   'espiritu-8-bits-8-bit-sprite-fortnite.webp',
@@ -235,21 +262,21 @@ export const C7S5_FILENAMES = new Set<string>([
 ]);
 
 /**
- * Determines whether a sprite belongs to C7S4 or C7S5.
- * - Explicit check for c7s5 / s5 in path or filename -> 'c7s5'
- * - Explicit check for c7s4 / s4 in path or filename -> 'c7s4'
- * - Match in existing C7S4_FILENAMES -> 'c7s4'
- * - Match in C7S5_FILENAMES -> 'c7s5'
- * - Any newly added sprite -> defaults to 'c7s5'
+ * Determines which chapter/season a sprite belongs to:
+ * - 'inf-s1': Fortnite Infinite Season 1 (∞ | T1 / ∞ | S1)
+ * - 'c7s5': Chapter 7 Mini Season: Cazatesoros (C7S5)
+ * - 'c7s4': Chapter 7 Season 4 (C7S4)
  */
 export function getSpriteSeason(filename: string, path: string = ''): SeasonId {
   const lower = (path + ' ' + filename).toLowerCase();
+  if (lower.includes('inf-s1') || lower.includes('infinito') || lower.includes('infinite-s1')) return 'inf-s1';
   if (lower.includes('c7s5') || lower.includes('season5') || lower.includes('season-5')) return 'c7s5';
   if (lower.includes('c7s4') || lower.includes('season4') || lower.includes('season-4')) return 'c7s4';
 
-  if (C7S4_FILENAMES.has(filename)) return 'c7s4';
+  if (INF_S1_FILENAMES.has(filename)) return 'inf-s1';
   if (C7S5_FILENAMES.has(filename)) return 'c7s5';
+  if (C7S4_FILENAMES.has(filename)) return 'c7s4';
 
-  // Default for all new additions
-  return 'c7s5';
+  // Default for all new future additions
+  return 'inf-s1';
 }
