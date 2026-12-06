@@ -567,19 +567,19 @@ const spriteTranslations: Record<string, { es: string; en: string }> = {
   // 2. Nox (Nox + Out of Time Special)
   'T_Icon_BR_Creature_Sprite_Nox_L.webp': { es: 'Espíritu Nox', en: 'Nox Sprite' },
   'T_Icon_BR_Creature_Sprite_Nox_Infinite_L.webp': { es: 'Espíritu Nox Infinito', en: 'Infinite Nox Sprite' },
-  'T_Icon_BR_Creature_Sprite_Nox_Special_L.webp': { es: 'Espíritu Nox Fuera de Tiempo', en: 'Out of Time Nox Sprite' },
+  'T_Icon_BR_Creature_Sprite_Nox_Special_L.webp': { es: 'Espíritu Nox Sin Tiempo', en: 'Out of Time Nox Sprite' },
 
-  // 3. Dirk (Assassin)
-  'T_Icon_BR_Creature_Sprite_Assassin_L.webp': { es: 'Espíritu Dirk', en: 'Dirk Sprite' },
-  'T_Icon_BR_Creature_Sprite_Assassin_Infinite_L.webp': { es: 'Espíritu Dirk Infinito', en: 'Infinite Dirk Sprite' },
+  // 3. Bandido / Dirk (Assassin)
+  'T_Icon_BR_Creature_Sprite_Assassin_L.webp': { es: 'Espíritu Bandido', en: 'Dirk Sprite' },
+  'T_Icon_BR_Creature_Sprite_Assassin_Infinite_L.webp': { es: 'Espíritu Bandido Infinito', en: 'Infinite Dirk Sprite' },
 
-  // 4. Cammo (Commando)
-  'T_Icon_BR_Creature_Sprite_Commando_L.webp': { es: 'Espíritu Cammo', en: 'Cammo Sprite' },
-  'T_Icon_BR_Creature_Sprite_Commando_Infinite_L.webp': { es: 'Espíritu Cammo Infinito', en: 'Infinite Cammo Sprite' },
+  // 4. Comando / Cammo (Commando)
+  'T_Icon_BR_Creature_Sprite_Commando_L.webp': { es: 'Espíritu Comando', en: 'Cammo Sprite' },
+  'T_Icon_BR_Creature_Sprite_Commando_Infinite_L.webp': { es: 'Espíritu Comando Infinito', en: 'Infinite Cammo Sprite' },
 
-  // 5. Maddival (Knight)
-  'T_Icon_BR_Creature_Sprite_Knight_L.webp': { es: 'Espíritu Maddival', en: 'Maddival Sprite' },
-  'T_Icon_BR_Creature_Sprite_Knight_Infinite_L.webp': { es: 'Espíritu Maddival Infinito', en: 'Infinite Maddival Sprite' },
+  // 5. Paladín / Maddival (Knight)
+  'T_Icon_BR_Creature_Sprite_Knight_L.webp': { es: 'Espíritu Paladín', en: 'Maddival Sprite' },
+  'T_Icon_BR_Creature_Sprite_Knight_Infinite_L.webp': { es: 'Espíritu Paladín Infinito', en: 'Infinite Maddival Sprite' },
 
   // 6. Burdie (Burdee)
   'T_Icon_BR_Creature_Sprite_Burdee_L.webp': { es: 'Espíritu Burdie', en: 'Burdie Sprite' },
@@ -589,17 +589,17 @@ const spriteTranslations: Record<string, { es: string; en: string }> = {
   'T_Icon_BR_Creature_Sprite_Durr_L.webp': { es: 'Espíritu Durry', en: 'Durry Sprite' },
   'T_Icon_BR_Creature_Sprite_Durr_Infinite_L.webp': { es: 'Espíritu Durry Infinito', en: 'Infinite Durry Sprite' },
 
-  // 8. Stitchup (Dr)
-  'T_Icon_BR_Creature_Sprite_Dr_L.webp': { es: 'Espíritu Stitchup', en: 'Stitchup Sprite' },
-  'T_Icon_BR_Creature_Sprite_Dr_Infinite_L.webp': { es: 'Espíritu Stitchup Infinito', en: 'Infinite Stitchup Sprite' },
+  // 8. Cirujano / Stitchup (Dr)
+  'T_Icon_BR_Creature_Sprite_Dr_L.webp': { es: 'Espíritu Cirujano', en: 'Stitchup Sprite' },
+  'T_Icon_BR_Creature_Sprite_Dr_Infinite_L.webp': { es: 'Espíritu Cirujano Infinito', en: 'Infinite Stitchup Sprite' },
 
-  // 9. Fixem (Motorhead)
-  'T_Icon_BR_Creature_Sprite_Motorhead_L.webp': { es: 'Espíritu Fixem', en: 'Fixem Sprite' },
-  'T_Icon_BR_Creature_Sprite_Motorhead_Infinite_L.webp': { es: 'Espíritu Fixem Infinito', en: 'Infinite Fixem Sprite' },
+  // 9. Mecánico / Fixem (Motorhead)
+  'T_Icon_BR_Creature_Sprite_Motorhead_L.webp': { es: 'Espíritu Mecánico', en: 'Fixem Sprite' },
+  'T_Icon_BR_Creature_Sprite_Motorhead_Infinite_L.webp': { es: 'Espíritu Mecánico Infinito', en: 'Infinite Fixem Sprite' },
 
-  // 10. Specks (Owl)
-  'T_Icon_BR_Creature_Sprite_Owl_L.webp': { es: 'Espíritu Specks', en: 'Specks Sprite' },
-  'T_Icon_BR_Creature_Sprite_Owl_Infinite_L.webp': { es: 'Espíritu Specks Infinito', en: 'Infinite Specks Sprite' },
+  // 10. Motitas / Specks (Owl)
+  'T_Icon_BR_Creature_Sprite_Owl_L.webp': { es: 'Espíritu Motitas', en: 'Specks Sprite' },
+  'T_Icon_BR_Creature_Sprite_Owl_Infinite_L.webp': { es: 'Espíritu Motitas Infinito', en: 'Infinite Specks Sprite' },
 };
 
 function parseSpriteTitles(filename: string): { titleEs: string; titleEn: string } {
@@ -755,7 +755,7 @@ function getTier(filename: string): number {
 }
 
 function getVariantMeta(filename: string, tier: number, season: string): { tagEs: string; tagEn: string; kind: string } {
-  if (tier === 10) return { tagEs: '✦ FUERA DE TIEMPO', tagEn: '✦ OUT OF TIME', kind: 'special' };
+  if (tier === 10) return { tagEs: '✦ SIN TIEMPO', tagEn: '✦ OUT OF TIME', kind: 'special' };
   if (tier === 9) return { tagEs: '∞ INFINITO', tagEn: '∞ INFINITE', kind: 'infinite' };
   if (tier === 8) return { tagEs: 'MALDITO', tagEn: 'CURSED', kind: 'cursed' };
   if (tier === 7) return { tagEs: 'CUAC', tagEn: 'QUACK', kind: 'quack' };
@@ -1499,17 +1499,17 @@ const c7s4Count = sprites.filter((s) => s.season === 'c7s4').length;
     let searchKeywords = id.toLowerCase();
     // Fortnite Infinite (∞ | S1) Search Keywords
     if (searchKeywords.includes('sprite_infinity_')) searchKeywords += ' fin infinity infinito flecha arrow';
-    if (searchKeywords.includes('sprite_nox_')) searchKeywords += ' nox hope gato cat cooldown special out of time fuera de tiempo';
-    if (searchKeywords.includes('sprite_assassin_')) searchKeywords += ' dirk assassin asesino capucha ninja sigilo cloak';
-    if (searchKeywords.includes('sprite_commando_')) searchKeywords += ' cammo commando comando militar gorra municion ammo';
-    if (searchKeywords.includes('sprite_knight_')) searchKeywords += ' maddival knight caballero oscuro armadura casco shield';
+    if (searchKeywords.includes('sprite_nox_')) searchKeywords += ' nox hope gato cat cooldown special out of time sin tiempo fuera de tiempo';
+    if (searchKeywords.includes('sprite_assassin_')) searchKeywords += ' bandido dirk assassin asesino capucha ninja sigilo cloak';
+    if (searchKeywords.includes('sprite_commando_')) searchKeywords += ' comando cammo commando militar gorra municion ammo';
+    if (searchKeywords.includes('sprite_knight_')) searchKeywords += ' paladin paladín maddival knight caballero oscuro armadura casco shield';
     if (searchKeywords.includes('sprite_burdee_')) searchKeywords += ' burdie burdee pollito pajaro birdie amarillo curacion';
     if (searchKeywords.includes('sprite_durr_')) searchKeywords += ' durry durrry durr hamburguesa burger comida food';
-    if (searchKeywords.includes('sprite_dr_')) searchKeywords += ' stitchup dr doctor medico curacion salud health';
-    if (searchKeywords.includes('sprite_motorhead_')) searchKeywords += ' fixem motorhead mecanico herramienta llave vehiculo';
-    if (searchKeywords.includes('sprite_owl_')) searchKeywords += ' specks owl buho búho lentes libro xp magico';
+    if (searchKeywords.includes('sprite_dr_')) searchKeywords += ' cirujano stitchup dr doctor medico médico curacion salud health';
+    if (searchKeywords.includes('sprite_motorhead_')) searchKeywords += ' mecanico mecánico fixem motorhead herramienta llave vehiculo';
+    if (searchKeywords.includes('sprite_owl_')) searchKeywords += ' motitas specks owl buho búho lentes libro xp magico';
     if (searchKeywords.includes('_infinite_')) searchKeywords += ' infinito infinite prismatico cosmico';
-    if (searchKeywords.includes('_special_')) searchKeywords += ' especial special out of time fuera de tiempo evento';
+    if (searchKeywords.includes('_special_')) searchKeywords += ' especial special out of time sin tiempo fuera de tiempo evento';
 
     // C7S5 Search Keywords
     if (searchKeywords.includes('feedjet') || searchKeywords.includes('transponder') || searchKeywords.includes('caracol')) searchKeywords += ' den den mushi caracol luffy one piece transmisor snail';
