@@ -557,7 +557,7 @@ const spriteTranslations: Record<string, { es: string; en: string }> = {
   'espiritu-sir-oscar-segundo-dorado-gold-sir-oscar-the-second-sprite-fortnite.webp': { es: 'Espíritu Sir Óscar Segundo Dorado', en: 'Gold Sir Oscar the Second Sprite' },
 
   // =========================================================================
-  // FORTNITE INFINITO / INFINITE (∞ | T1 / ∞ | S1) - 21 NUEVOS ESPÍRITUS
+  // FORTNITE INFINITO / INFINITE (∞ | T1 / ∞ | S1) - 29 NUEVOS ESPÍRITUS
   // =========================================================================
 
   // 1. Fin (Infinity)
@@ -600,6 +600,22 @@ const spriteTranslations: Record<string, { es: string; en: string }> = {
   // 10. Motitas / Specks (Owl)
   'T_Icon_BR_Creature_Sprite_Owl_L.webp': { es: 'Espíritu Motitas', en: 'Specks Sprite' },
   'T_Icon_BR_Creature_Sprite_Owl_Infinite_L.webp': { es: 'Espíritu Motitas Infinito', en: 'Infinite Specks Sprite' },
+
+  // 11. Glitch (Glitch)
+  'T_Icon_BR_Creature_Sprite_Glitch_L.webp': { es: 'Espíritu Glitch', en: 'Glitch Sprite' },
+  'T_Icon_BR_Creature_Sprite_Glitch_Infinite_L.webp': { es: 'Espíritu Glitch Infinito', en: 'Infinite Glitch Sprite' },
+
+  // 12. Porrista / Chiri (Cheer)
+  'T_Icon_BR_Creature_Sprite_Cheer_L.webp': { es: 'Espíritu Porrista', en: 'Chiri Sprite' },
+  'T_Icon_BR_Creature_Sprite_Cheer_Infinite_L.webp': { es: 'Espíritu Porrista Infinito', en: 'Infinite Chiri Sprite' },
+
+  // 13. Pepp (Habanero)
+  'T_Icon_BR_Creature_Sprite_Habanero_L.webp': { es: 'Espíritu Pepp', en: 'Pepp Sprite' },
+  'T_Icon_BR_Creature_Sprite_Habanero_Infinite_L.webp': { es: 'Espíritu Pepp Infinito', en: 'Infinite Pepp Sprite' },
+
+  // 14. Snowbud (Snowman)
+  'T_Icon_BR_Creature_Sprite_Snowman_L.webp': { es: 'Espíritu Snowbud', en: 'Snowbud Sprite' },
+  'T_Icon_BR_Creature_Sprite_Snowman_Infinite_L.webp': { es: 'Espíritu Snowbud Infinito', en: 'Infinite Snowbud Sprite' },
 };
 
 function parseSpriteTitles(filename: string): { titleEs: string; titleEn: string } {
@@ -625,6 +641,10 @@ const familyOrder = [
   'stitchup',
   'fixem',
   'specks',
+  'glitch',
+  'chiri',
+  'pepp',
+  'snowbud',
 
   // C7S5 Mini Temporada: Cazatesoros (Treasure Hunters)
   'barry-o-fish',
@@ -687,6 +707,10 @@ function getFamily(filename: string): string {
   if (filename.includes('Sprite_Dr_')) return 'stitchup';
   if (filename.includes('Sprite_Motorhead_')) return 'fixem';
   if (filename.includes('Sprite_Owl_')) return 'specks';
+  if (filename.includes('Sprite_Glitch_')) return 'glitch';
+  if (filename.includes('Sprite_Cheer_')) return 'chiri';
+  if (filename.includes('Sprite_Habanero_')) return 'pepp';
+  if (filename.includes('Sprite_Snowman_')) return 'snowbud';
 
   // C7S5 Mini Temporada: Cazatesoros (Treasure Hunters)
   if (filename.includes('BarrelOfFish') || filename.includes('barry')) return 'barry-o-fish';
@@ -1007,7 +1031,7 @@ const c7s4Count = sprites.filter((s) => s.season === 'c7s4').length;
               width={sprite.imageMetadata.width}
               height={sprite.imageMetadata.height}
               class="sprite-img" 
-              loading={index < 21 ? "eager" : "lazy"}
+              loading={index < infS1Count ? "eager" : "lazy"}
               decoding="async"
             />
           </div>
@@ -1508,6 +1532,10 @@ const c7s4Count = sprites.filter((s) => s.season === 'c7s4').length;
     if (searchKeywords.includes('sprite_dr_')) searchKeywords += ' cirujano stitchup dr doctor medico médico curacion salud health';
     if (searchKeywords.includes('sprite_motorhead_')) searchKeywords += ' mecanico mecánico fixem motorhead herramienta llave vehiculo';
     if (searchKeywords.includes('sprite_owl_')) searchKeywords += ' motitas specks owl buho búho lentes libro xp magico';
+    if (searchKeywords.includes('sprite_glitch_')) searchKeywords += ' glitch fallo error mitico mítico mejorar upgrade';
+    if (searchKeywords.includes('sprite_cheer_')) searchKeywords += ' porrista chiri cheer animadora pompones revivir revive';
+    if (searchKeywords.includes('sprite_habanero_')) searchKeywords += ' pepp habanero chile picante spicy pepper fuego velocidad sprint';
+    if (searchKeywords.includes('sprite_snowman_')) searchKeywords += ' snowbud snowman muñeco muneco nieve invierno winterfest hielo deslizar';
     if (searchKeywords.includes('_infinite_')) searchKeywords += ' infinito infinite prismatico cosmico';
     if (searchKeywords.includes('_special_')) searchKeywords += ' especial special out of time sin tiempo fuera de tiempo evento';
 
