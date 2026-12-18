@@ -605,17 +605,17 @@ const spriteTranslations: Record<string, { es: string; en: string }> = {
   'T_Icon_BR_Creature_Sprite_Glitch_L.webp': { es: 'Espíritu Glitch', en: 'Glitch Sprite' },
   'T_Icon_BR_Creature_Sprite_Glitch_Infinite_L.webp': { es: 'Espíritu Glitch Infinito', en: 'Infinite Glitch Sprite' },
 
-  // 12. Porrista / Chiri (Cheer)
-  'T_Icon_BR_Creature_Sprite_Cheer_L.webp': { es: 'Espíritu Porrista', en: 'Chiri Sprite' },
-  'T_Icon_BR_Creature_Sprite_Cheer_Infinite_L.webp': { es: 'Espíritu Porrista Infinito', en: 'Infinite Chiri Sprite' },
+  // 12. Animador / Chiri (Cheer)
+  'T_Icon_BR_Creature_Sprite_Cheer_L.webp': { es: 'Espíritu Animador', en: 'Chiri Sprite' },
+  'T_Icon_BR_Creature_Sprite_Cheer_Infinite_L.webp': { es: 'Espíritu Animador Infinito', en: 'Infinite Chiri Sprite' },
 
-  // 13. Pepp (Habanero)
-  'T_Icon_BR_Creature_Sprite_Habanero_L.webp': { es: 'Espíritu Pepp', en: 'Pepp Sprite' },
-  'T_Icon_BR_Creature_Sprite_Habanero_Infinite_L.webp': { es: 'Espíritu Pepp Infinito', en: 'Infinite Pepp Sprite' },
+  // 13. Pimiento / Pepp (Habanero)
+  'T_Icon_BR_Creature_Sprite_Habanero_L.webp': { es: 'Espíritu Pimiento', en: 'Pepp Sprite' },
+  'T_Icon_BR_Creature_Sprite_Habanero_Infinite_L.webp': { es: 'Espíritu Pimiento Infinito', en: 'Infinite Pepp Sprite' },
 
-  // 14. Snowbud (Snowman)
-  'T_Icon_BR_Creature_Sprite_Snowman_L.webp': { es: 'Espíritu Snowbud', en: 'Snowbud Sprite' },
-  'T_Icon_BR_Creature_Sprite_Snowman_Infinite_L.webp': { es: 'Espíritu Snowbud Infinito', en: 'Infinite Snowbud Sprite' },
+  // 14. Muñeco de Nieve / Snowbud (Snowman)
+  'T_Icon_BR_Creature_Sprite_Snowman_L.webp': { es: 'Espíritu Muñeco de Nieve', en: 'Snowbud Sprite' },
+  'T_Icon_BR_Creature_Sprite_Snowman_Infinite_L.webp': { es: 'Espíritu Muñeco de Nieve Infinito', en: 'Infinite Snowbud Sprite' },
 };
 
 function parseSpriteTitles(filename: string): { titleEs: string; titleEn: string } {
@@ -1533,9 +1533,9 @@ const c7s4Count = sprites.filter((s) => s.season === 'c7s4').length;
     if (searchKeywords.includes('sprite_motorhead_')) searchKeywords += ' mecanico mecánico fixem motorhead herramienta llave vehiculo';
     if (searchKeywords.includes('sprite_owl_')) searchKeywords += ' motitas specks owl buho búho lentes libro xp magico';
     if (searchKeywords.includes('sprite_glitch_')) searchKeywords += ' glitch fallo error mitico mítico mejorar upgrade';
-    if (searchKeywords.includes('sprite_cheer_')) searchKeywords += ' porrista chiri cheer animadora pompones revivir revive';
-    if (searchKeywords.includes('sprite_habanero_')) searchKeywords += ' pepp habanero chile picante spicy pepper fuego velocidad sprint';
-    if (searchKeywords.includes('sprite_snowman_')) searchKeywords += ' snowbud snowman muñeco muneco nieve invierno winterfest hielo deslizar';
+    if (searchKeywords.includes('sprite_cheer_')) searchKeywords += ' animador animadora chiri cheer porrista pompones revivir revive';
+    if (searchKeywords.includes('sprite_habanero_')) searchKeywords += ' pimiento pepp habanero chile picante spicy pepper fuego velocidad sprint';
+    if (searchKeywords.includes('sprite_snowman_')) searchKeywords += ' muñeco muneco de nieve snowbud snowman invierno winterfest hielo deslizar';
     if (searchKeywords.includes('_infinite_')) searchKeywords += ' infinito infinite prismatico cosmico';
     if (searchKeywords.includes('_special_')) searchKeywords += ' especial special out of time sin tiempo fuera de tiempo evento';
 
