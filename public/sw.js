@@ -1,4 +1,4 @@
-const CACHE_NAME = 'fortnite-sprites-infinite-v8';
+const CACHE_NAME = 'fortnite-sprites-infinite-v9';
 const ASSETS_TO_CACHE = [
   '/',
   '/index.html',

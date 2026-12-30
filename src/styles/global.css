@@ -1457,6 +1457,12 @@ main {
   border-color: rgba(0, 229, 255, 0.55);
 }
 
+.sprite-variant-chip.kind-frozen {
+  background: linear-gradient(90deg, rgba(125, 211, 252, 0.24), rgba(56, 189, 248, 0.26), rgba(224, 242, 254, 0.2));
+  color: #e0f7ff;
+  border-color: rgba(125, 211, 252, 0.65);
+}
+
 .sprite-variant-chip.kind-special {
   background: linear-gradient(90deg, rgba(255, 62, 200, 0.28), rgba(168, 85, 247, 0.32));
   color: #ffd6f4;

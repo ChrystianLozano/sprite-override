@@ -1,39 +1,53 @@
 export type SeasonId = 'inf-s1' | 'c7s5' | 'c7s4';
 
 /**
- * List of all 29 sprites from Fortnite Infinite Season 1 (∞ | S1 / ∞ | T1).
+ * List of all 43 sprites from Fortnite Infinite Season 1 (∞ | S1 / ∞ | T1).
  * Any newly added sprite not in C7S4 or C7S5 defaults to 'inf-s1'.
  */
 export const INF_S1_FILENAMES = new Set<string>([
   'T_Icon_BR_Creature_Sprite_Assassin_L.webp',
   'T_Icon_BR_Creature_Sprite_Assassin_Infinite_L.webp',
+  'T_Icon_BR_Creature_Sprite_Assassin_Frozen_L.webp',
   'T_Icon_BR_Creature_Sprite_Burdee_L.webp',
   'T_Icon_BR_Creature_Sprite_Burdee_Infinite_L.webp',
+  'T_Icon_BR_Creature_Sprite_Burdee_Frozen_L.webp',
   'T_Icon_BR_Creature_Sprite_Cheer_L.webp',
   'T_Icon_BR_Creature_Sprite_Cheer_Infinite_L.webp',
+  'T_Icon_BR_Creature_Sprite_Cheer_Frozen_L.webp',
   'T_Icon_BR_Creature_Sprite_Commando_L.webp',
   'T_Icon_BR_Creature_Sprite_Commando_Infinite_L.webp',
+  'T_Icon_BR_Creature_Sprite_Commando_Frozen_L.webp',
   'T_Icon_BR_Creature_Sprite_Dr_L.webp',
   'T_Icon_BR_Creature_Sprite_Dr_Infinite_L.webp',
+  'T_Icon_BR_Creature_Sprite_Dr_Frozen_L.webp',
   'T_Icon_BR_Creature_Sprite_Durr_L.webp',
   'T_Icon_BR_Creature_Sprite_Durr_Infinite_L.webp',
+  'T_Icon_BR_Creature_Sprite_Durr_Frozen_L.webp',
   'T_Icon_BR_Creature_Sprite_Glitch_L.webp',
   'T_Icon_BR_Creature_Sprite_Glitch_Infinite_L.webp',
+  'T_Icon_BR_Creature_Sprite_Glitch_Frozen_L.webp',
   'T_Icon_BR_Creature_Sprite_Habanero_L.webp',
   'T_Icon_BR_Creature_Sprite_Habanero_Infinite_L.webp',
+  'T_Icon_BR_Creature_Sprite_Habanero_Frozen_L.webp',
   'T_Icon_BR_Creature_Sprite_Infinity_L.webp',
   'T_Icon_BR_Creature_Sprite_Infinity_Infinite_L.webp',
+  'T_Icon_BR_Creature_Sprite_Infinity_Frozen_L.webp',
   'T_Icon_BR_Creature_Sprite_Knight_L.webp',
   'T_Icon_BR_Creature_Sprite_Knight_Infinite_L.webp',
+  'T_Icon_BR_Creature_Sprite_Knight_Frozen_L.webp',
   'T_Icon_BR_Creature_Sprite_Motorhead_L.webp',
   'T_Icon_BR_Creature_Sprite_Motorhead_Infinite_L.webp',
+  'T_Icon_BR_Creature_Sprite_Motorhead_Frozen_L.webp',
   'T_Icon_BR_Creature_Sprite_Nox_L.webp',
   'T_Icon_BR_Creature_Sprite_Nox_Infinite_L.webp',
+  'T_Icon_BR_Creature_Sprite_Nox_Frozen_L.webp',
   'T_Icon_BR_Creature_Sprite_Nox_Special_L.webp',
   'T_Icon_BR_Creature_Sprite_Owl_L.webp',
   'T_Icon_BR_Creature_Sprite_Owl_Infinite_L.webp',
+  'T_Icon_BR_Creature_Sprite_Owl_Frozen_L.webp',
   'T_Icon_BR_Creature_Sprite_Snowman_L.webp',
   'T_Icon_BR_Creature_Sprite_Snowman_Infinite_L.webp',
+  'T_Icon_BR_Creature_Sprite_Snowman_Frozen_L.webp',
 ]);
 
 /**
